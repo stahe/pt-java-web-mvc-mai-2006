@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-java-web-mvc-mai-2006/aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-2.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-java-web-mvc-mai-2006/aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-2.html">
       
       
         <link rel="prev" href="spring-ioc.html">
       
       
-        <link rel="next" href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-3---sgbd-firebird.html">
+        <link rel="next" href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-3---sgbd-firebird.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>16. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 2 - Fundamentos do desenvolvimento web MVC em Java através de exemplos</title>
+        <title>16. Aplicação web MVC numa arquitetura de três camadas – Exemplo 2 - Fundamentos do desenvolvimento web MVC em Java através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#16-aplicacao-web-mvc-numa-arquitetura-de-3-camadas-exemplo-2" class="md-skip">
+        <a href="#16-aplicacao-web-mvc-numa-arquitetura-de-tres-camadas-exemplo-2" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              16. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 2
+              16. Aplicação web MVC numa arquitetura de três camadas – Exemplo 2
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ferramentas-utilizadas-neste-documento.html" class="md-nav__link">
+      <a href="as-ferramentas-utilizadas-neste-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Ferramentas utilizadas neste documento
+    2. As ferramentas utilizadas neste documento
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="desenvolvimento-mvc-modelo-visao-controlador.html" class="md-nav__link">
+      <a href="desenvolvimento-mvc-modelo---vista---controlador.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Desenvolvimento MVC (Modelo–Visão–Controlador)
+    4. Desenvolvimento MVC (Modelo – Vista – Controlador)
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-pessoa---versao-1.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Aplicação Web MVC [pessoa] – Versão 1
+    5. Aplicação web MVC [personne] – versão 1
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-2.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Aplicação Web MVC [person] – Versão 2
+    6. Aplicação web MVC [personne] – versão 2
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-3.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-3.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Aplicação Web MVC [person] – Versão 3
+    7. Aplicação web MVC [personne] – versão 3
   
 
     
@@ -519,14 +521,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-4.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-4.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Aplicação Web MVC [person] – Versão 4
+    9. Aplicação web MVC [personne] – versão 4
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-5.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-5.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Aplicação Web MVC [person] – Versão 5
+    10. Aplicação web MVC [personne] – versão 5
   
 
     
@@ -573,14 +575,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-6.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Aplicação Web MVC [person] – Versão 6
+    11. Aplicação web MVC [personne] – versão 6
   
 
     
@@ -600,14 +602,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-7.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-7.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Aplicação Web MVC [person] – Versão 7
+    12. Aplicação web MVC [personne] – versão 7
   
 
     
@@ -627,14 +629,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-pessoa---versao-8.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Aplicação Web MVC [pessoa] – Versão 8
+    13. Aplicação web MVC [personne] – versão 8
   
 
     
@@ -654,14 +656,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-1.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 1
+    14. Aplicação web MVC numa arquitetura de três camadas – Exemplo 1
   
 
     
@@ -724,7 +726,7 @@
   <span class="md-ellipsis">
     
   
-    16. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 2
+    16. Aplicação web MVC numa arquitetura de três camadas – Exemplo 2
   
 
     
@@ -735,14 +737,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-2.html" class="md-nav__link md-nav__link--active">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-2.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 2
+    16. Aplicação web MVC numa arquitetura de três camadas – Exemplo 2
   
 
     
@@ -768,10 +770,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#161-introducao" class="md-nav__link">
+  <a href="#161-introduction" class="md-nav__link">
     <span class="md-ellipsis">
       
-        16.1. Introdução
+        16.1. Introduction
       
     </span>
   </a>
@@ -804,14 +806,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-3---sgbd-firebird.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-3---sgbd-firebird.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 3 – SGBD Firebird
+    17. Aplicação web MVC numa arquitetura de três camadas – Exemplo 3 – SGBD Firebird
   
 
     
@@ -831,14 +833,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-4-postgres.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-4-postgres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    18. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 4, Postgres
+    18. Aplicação web MVC numa arquitetura de três camadas – Exemplo 4, Postgres
   
 
     
@@ -858,14 +860,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-5-mysql.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-5-mysql.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 5, MySQL
+    19. Aplicação web MVC numa arquitetura de três camadas – Exemplo 5, MySQL
   
 
     
@@ -885,14 +887,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-6-sql-server-express.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-6-sql-server-express.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    20. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 6, SQL Server Express
+    20. Aplicação web MVC numa arquitetura de três camadas – Exemplo 6, SQL Server Express
   
 
     
@@ -976,26 +978,26 @@
 
 
 
-<h1 id="16-aplicacao-web-mvc-numa-arquitetura-de-3-camadas-exemplo-2">16. <span style="color: #365f91">Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 2</span></h1>
-<h2 id="161-introducao">16.1. <span style="color: #4f81bd">Introdução</span></h2>
-<p>Escrevemos a aplicação [people-01] com a seguinte estrutura:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000453000001A688342E64.png" width="554" height="211" style="display:inline-block; margin:4px;width:14.646cm;height:5.583cm;" class="odt-zoomable" data-zoom-src="images/1000000000000453000001A688342E64.png" /></td></tr></table>
+<h1 id="16-aplicacao-web-mvc-numa-arquitetura-de-tres-camadas-exemplo-2">16. <span style="color: #365f91">Aplicação web MVC numa arquitetura de três camadas – Exemplo 2</span></h1>
+<h2 id="161-introduction">16.1. <span style="color: #4f81bd">Introduction</span></h2>
+<p>Escrevemos a aplicação [personnes-01] com a seguinte estrutura:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000453000001A688342E64.png" width="554" height="211" style="display:inline-block; margin:4px;width:14.646cm;height:5.583cm;" class="odt-zoomable" data-zoom-src="images/1000000000000453000001A688342E64.png" /></td></tr></table>
 
-<p>A camada [dao] implementou a lista de pessoas gerida utilizando um objeto [ArrayList]. Isto permitiu-nos evitar complicar excessivamente as camadas [dao] e [service], para que pudéssemos concentrar-nos na camada [web]. Queremos evoluir a aplicação para um ambiente mais realista, onde a lista de pessoas seria armazenada numa tabela de base de dados. Isto exigirá que alteremos a camada [dao]. Isto terá impacto nas outras duas camadas. Para tirar partido da independência de camadas proporcionada pelo Spring IoC, vamos pegar na aplicação [people-01] e configurá-la com o Spring IoC:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000460000001EFDB5A51B6.png" width="560" height="248" style="display:inline-block; margin:4px;width:14.817cm;height:6.549cm;" class="odt-zoomable" data-zoom-src="images/1000000000000460000001EFDB5A51B6.png" /></td></tr></table>
+<p>A camada [dao] implementava a lista de pessoas gerida por meio de um objeto [ArrayList]. Isto permitiu-nos não nos debruçarmos sobre as camadas [dao] e [service], para nos concentrarmos na camada [web]. Pretendemos evoluir a aplicação para um ambiente mais realista, em que a lista de pessoas seja armazenada numa tabela de base de dados. Isto levará a que alteremos a camada [dao], o que terá impacto nas outras duas camadas. Para tirar partido da independência das camadas proporcionada pelo Spring IoC, vamos retomar a aplicação [personnes-01] e configurá-la com o Spring IoC:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000460000001EFDB5A51B6.png" width="560" height="248" style="display:inline-block; margin:4px;width:14.817cm;height:6.549cm;" class="odt-zoomable" data-zoom-src="images/1000000000000460000001EFDB5A51B6.png" /></td></tr></table>
 
-<p>A nova aplicação será chamada [people-02]. Depois de escrita, sabemos que poderemos modificar as camadas [DAO] e [service] sem alterar o código na camada [web]. É exatamente isso que pretendemos.</p>
-<p>Criamos um novo projeto Eclipse [people-02] copiando e colando o projeto [people-01], conforme explicado na secção<a href="#personne2-eclipse"><u><span style="color: #0563c1"> 6.2</span></u></a>:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000015700000177DD14A364.png" width="172" height="188" style="display:inline-block; margin:4px;width:4.538cm;height:4.962cm;" class="odt-zoomable" data-zoom-src="images/100000000000015700000177DD14A364.png" /></td></tr></table>
+<p>A nova aplicação chamar-se-á [personnes-02]. Assim que estiver desenvolvida, sabemos que poderemos alterar as camadas [dao] e [service] sem alterar o código da camada [web]. É isso que pretendemos.</p>
+<p>Criamos um novo projeto Eclipse [personnes-02] através de copiar/colar do projeto [personnes-01], tal como foi explicado no parágrafo<a href="aplicacao-web-mvc-personne---versao-2.html#personne2-eclipse"><u><span style="color: #0563c1"> 6.2</span></u></a>:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015700000177DD14A364.png" width="172" height="188" style="display:inline-block; margin:4px;width:4.538cm;height:4.962cm;" class="odt-zoomable" data-zoom-src="images/100000000000015700000177DD14A364.png" /></td></tr></table>
 
-<p>Em [1], vemos aparecer o ficheiro de configuração, no qual iremos definir os beans para as camadas [dao] e [service]. O seu conteúdo é o seguinte:</p>
+<p>No [1], surge o ficheiro de configuração no qual iremos definir os beans das camadas [dao] e [service]. O seu conteúdo é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml </span><span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;1.0&quot; </span><span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#008080">?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE </span><span style="color:#000080">beans </span><span style="color:#808080">PUBLIC </span><span style="color:#000080">&quot;-//SPRING//DTD BEAN//EN&quot; </span><span style="color:#3f7f5f">&quot;http://www.springframework.org/dtd/spring-beans.dtd&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">beans</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- the dao class --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- a classe DAO --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">bean </span><span style="color:#7f007f">id</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;dao&quot; </span><span style="color:#7f007f">class</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;istia.st.mvc.personnes.dao.DaoImpl&quot; </span><span style="color:#7f007f">init-method</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;init&quot;</span><span style="color:#008080">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- service class --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- a classe de serviço --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">bean </span><span style="color:#7f007f">id</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;service&quot; </span><span style="color:#7f007f">class</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;istia.st.mvc.personnes.service.ServiceImpl&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">property </span><span style="color:#7f007f">name</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;dao&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">ref </span><span style="color:#7f007f">local</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;dao&quot; </span><span style="color:#008080">/&gt;</span></span></span>
@@ -1005,11 +1007,11 @@
 </code></pre></div>
 
 <ul>
-  <li>Linha 5: Define o bean denominado [dao] como uma instância da classe [DaoImpl]. Após a instanciação, o método [init] da instância é executado.
+  <li>linha 5: define o bean denominado [dao] como uma instância da classe [DaoImpl]. Após a instanciação, é executado o método [init] da instância.
   </li>
-  <li>linhas 7–10: definem o bean denominado [service] como uma instância da classe [ServiceImpl].
+  <li>linhas 7-10: definem o bean denominado [service] como uma instância da classe [ServiceImpl].
   </li>
-  <li>linhas 8–10: a propriedade [dao] da instância [DaoImpl] é inicializada com a referência à camada [dao] criada na linha 5. Recorde-se que a classe [ServiceImpl] possui, de facto, a propriedade [dao] e o setter correspondente:
+  <li>linhas 8-10: a propriedade [dao] da instância [DaoImpl] é inicializada com a referência da camada [dao] criada na linha 5. Recorde-se que a classe [ServiceImpl] possui, de facto, a propriedade [dao] e o setter correspondente:
   </li>
 </ul>
 
@@ -1027,7 +1029,7 @@
 <span class="normal"><a href="#__codelineno-0-12">12</a></span>
 <span class="normal"><a href="#__codelineno-0-13">13</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ServiceImpl</span><span class="w"> </span><span class="kd">implements</span><span class="w"> </span><span class="n">IService</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">    </span><span class="c1">// the [dao] layer</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="w">     </span><span class="c1">// a camada [dao]</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">IDao</span><span class="w"> </span><span class="n">dao</span><span class="p">;</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5"></a>
 <a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="n">IDao</span><span class="w"> </span><span class="nf">getDao</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
@@ -1039,7 +1041,7 @@
 <a id="__codelineno-0-12" name="__codelineno-0-12"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="p">...</span>
 </code></pre></div></td></tr></table></div>
-<p>É claro que este ficheiro, por si só, não faz nada. O controlador [Application] irá utilizá-lo no seu método [init] para instanciar a camada [service]. Vamos recordar a versão anterior do método [init] do controlador:</p>
+<p>É claro que, por si só, este ficheiro não faz nada. O controlador [Application] irá utilizá-lo no seu método [init] para instanciar a camada [service]. Recordemos a versão anterior do método [init] do controlador:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-1-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-1-3"> 3</a></span>
@@ -1059,22 +1061,22 @@
 <span class="normal"><a href="#__codelineno-1-17">17</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1"></a><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;serial&quot;</span><span class="p">)</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Application</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HttpServlet</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3"></a><span class="p">...</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="w">    </span><span class="c1">// service</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4"></a><span class="w">     </span><span class="c1">// serviço</span>
 <a id="__codelineno-1-5" name="__codelineno-1-5"></a><span class="w">    </span><span class="n">ServiceImpl</span><span class="w"> </span><span class="n">service</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
 <a id="__codelineno-1-6" name="__codelineno-1-6"></a>
-<a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="w">    </span><span class="c1">// init</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7"></a><span class="w">     </span><span class="c1">// inicialização</span>
 <a id="__codelineno-1-8" name="__codelineno-1-8"></a><span class="w">    </span><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;unchecked&quot;</span><span class="p">)</span>
 <a id="__codelineno-1-9" name="__codelineno-1-9"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">init</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-1-10" name="__codelineno-1-10"></a><span class="p">...</span>
-<a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="w">        </span><span class="c1">// dao] layer instantiation</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11"></a><span class="w">         </span><span class="c1">// instanciação da camada [dao]</span>
 <a id="__codelineno-1-12" name="__codelineno-1-12"></a><span class="w">        </span><span class="n">DaoImpl</span><span class="w"> </span><span class="n">dao</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">DaoImpl</span><span class="p">();</span>
 <a id="__codelineno-1-13" name="__codelineno-1-13"></a><span class="w">        </span><span class="n">dao</span><span class="p">.</span><span class="na">init</span><span class="p">();</span>
-<a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="w">        </span><span class="c1">// instantiation of the [service] layer</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14"></a><span class="w">         </span><span class="c1">// instanciação da camada [service]</span>
 <a id="__codelineno-1-15" name="__codelineno-1-15"></a><span class="w">        </span><span class="n">service</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ServiceImpl</span><span class="p">();</span>
 <a id="__codelineno-1-16" name="__codelineno-1-16"></a><span class="w">        </span><span class="n">service</span><span class="p">.</span><span class="na">setDao</span><span class="p">(</span><span class="n">dao</span><span class="p">);</span>
 <a id="__codelineno-1-17" name="__codelineno-1-17"></a><span class="w">    </span><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
-<p>Na linha 5, tivemos de nomear explicitamente a classe de implementação da camada [service] e, na linha 12, a da camada [dao]. Com o Spring IoC, o método [init] passa a ser o seguinte:</p>
+<p>Na linha 5, fomos obrigados a nomear explicitamente a classe de implementação da camada [service] e, na linha 12, a da camada [dao]. Com o Spring IoC, o método [init] passa a ser o seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
@@ -1091,57 +1093,57 @@
 <span class="normal"><a href="#__codelineno-2-14">14</a></span>
 <span class="normal"><a href="#__codelineno-2-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;serial&quot;</span><span class="p">)</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">Application</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HttpServlet</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="w">    </span><span class="c1">// instance parameters</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="w">     </span><span class="c1">// parâmetros de instância</span>
 <a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="w">    </span><span class="p">...</span>
 <a id="__codelineno-2-5" name="__codelineno-2-5"></a>
-<a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="w">    </span><span class="c1">// service</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="w">     </span><span class="c1">// serviço</span>
 <a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">IService</span><span class="w"> </span><span class="n">service</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
 <a id="__codelineno-2-8" name="__codelineno-2-8"></a>
-<a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="w">    </span><span class="c1">// init</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="w">     </span><span class="c1">// inicialização</span>
 <a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="w">    </span><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;unchecked&quot;</span><span class="p">)</span>
 <a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">init</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-2-12" name="__codelineno-2-12"></a><span class="w">    </span><span class="p">...</span>
-<a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="w">        </span><span class="c1">// instantiation of the [service] layer</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="w">         </span><span class="c1">// instanciação da camada [service]</span>
 <a id="__codelineno-2-14" name="__codelineno-2-14"></a><span class="w">        </span><span class="n">service</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">IService</span><span class="p">)</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">XmlBeanFactory</span><span class="p">(</span><span class="k">new</span><span class="w"> </span><span class="n">ClassPathResource</span><span class="p">(</span><span class="s">&quot;spring-config.xml&quot;</span><span class="p">)).</span><span class="na">getBean</span><span class="p">(</span><span class="s">&quot;service&quot;</span><span class="p">);</span>
 <a id="__codelineno-2-15" name="__codelineno-2-15"></a><span class="w">    </span><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linha 7: o campo privado [service] já não é do tipo [ServiceImpl], mas sim do tipo [IService], ou seja, do tipo da interface da camada [service]. A camada [web] já não está, portanto, vinculada a uma implementação específica desta interface.
+  <li>linha 7: o campo privado [service] já não é do tipo [ServiceImpl], mas sim do tipo [IService], c.a.d. do tipo da interface da camada [service]. A camada [web] já não está, portanto, ligada a uma implementação específica desta interface.
   </li>
   <li>linha 14: inicialização do campo [service] a partir do ficheiro de configuração [spring-config.xml].
   </li>
 </ul>
 
-<p>Estas são as únicas alterações a serem feitas. Vamos integrar esta nova aplicação no Tomcat, iniciá-la e, em seguida, solicitar a URL [http://localhost:8080/personnes-02]:</p>
-<p><img src="images/100000000000029D000001041F5344F7.png" width="467" height="181" style="width:12.351cm;height:4.8cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029D000001041F5344F7.png" /></p>
+<p>Estas são as únicas alterações a efetuar. Vamos integrar esta nova aplicação no Tomcat, iniciar o servidor e, em seguida, aceder à URL [http://localhost:8080/personnes-02]:</p>
+<p><img src="images/100000000000029D000001041F5344F7.png" width="467" height="182" style="width:12.351cm;height:4.821cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029D000001041F5344F7.png" /></p>
 <h2 id="162-arquivamento-da-aplicacao-web">16.2. <span style="color: #4f81bd">Arquivamento da aplicação web</span></h2>
-<p>Desenvolvemos um projeto Eclipse/Tomcat para uma aplicação de três camadas:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000044B000001DC60802F74.png" width="550" height="238" style="display:inline-block; margin:4px;width:14.54cm;height:6.299cm;" class="odt-zoomable" data-zoom-src="images/100000000000044B000001DC60802F74.png" /></td></tr></table>
+<p>Desenvolvemos um projeto Eclipse/Tomcat de uma aplicação de três camadas:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000044B000001DC60802F74.png" width="550" height="238" style="display:inline-block; margin:4px;width:14.54cm;height:6.297cm;" class="odt-zoomable" data-zoom-src="images/100000000000044B000001DC60802F74.png" /></td></tr></table>
 
-<p>Numa versão futura, o grupo de pessoas será armazenado numa tabela da base de dados. </p>
+<p>Numa versão futura, o grupo de pessoas será inserido numa tabela da base de dados. </p>
 <ul>
-  <li>Isto exigirá uma reescrita da camada [<b>DAO</b>]. Isto é fácil de compreender.
+  <li>Isso implicará uma reescrita da camada [dao]. Isto é fácil de compreender.
   </li>
-  <li>A camada [<b>service</b>] também será modificada. Atualmente, a sua única função é garantir o acesso sincronizado aos dados geridos pela camada [dao]. Para tal, sincronizámos todos os métodos na camada [service]. Já explicámos por que razão esta sincronização foi colocada nesta camada e não na camada [DAO]. Na nova versão, a camada [service] continuará a ter como única função a sincronização do acesso, mas esta será tratada por transações de base de dados em vez de pela sincronização de métodos Java.
+  <li>A camada [service] também será alterada. Atualmente, a sua única função é garantir um acesso sincronizado aos dados geridos pela camada [dao]. Para tal, sincronizámos todos os métodos da camada [service]. Já explicámos por que razão esta sincronização foi colocada nesta camada e não na camada [dao]. Na nova versão, a camada [service] continuará a ter como única função a sincronização dos acessos, mas esta será assegurada por transações de base de dados, em vez de pela sincronização de métodos Java.
   </li>
-  <li>A camada [<b>web</b>] permanecerá inalterada.
+  <li>A camada [web] permanecerá inalterada.
   </li>
 </ul>
 
-<p>Para facilitar a transição de uma versão para a seguinte, estamos a criar um novo projeto Eclipse [mvc-personnes-02B], uma cópia do projeto anterior [mvc-personnes-02], mas onde as camadas [web, service, dao, entities] foram colocadas em arquivos .jar:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000164000002BC0809F742.png" width="178" height="350" style="display:inline-block; margin:4px;width:4.71cm;height:9.26cm;" class="odt-zoomable" data-zoom-src="images/1000000000000164000002BC0809F742.png" /></td></tr></table>
+<p>Para facilitar a transição de uma versão para outra, criamos um novo projeto Eclipse [mvc-personnes-02B], uma cópia do projeto anterior [mvc-personnes-02], mas onde as camadas [web, service, dao, entites] foram colocadas em arquivos .jar:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000164000002BC0809F742.png" width="178" height="350" style="display:inline-block; margin:4px;width:4.71cm;height:9.26cm;" class="odt-zoomable" data-zoom-src="images/1000000000000164000002BC0809F742.png" /></td></tr></table>
 
-<p>A pasta [src] contém agora apenas o ficheiro de configuração do Spring [spring-config.xml]. Anteriormente, também continha o código-fonte das classes Java. Estes elementos foram removidos e substituídos pelas suas versões compiladas, colocadas nos arquivos [people-*.jar] apresentados em [1]:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000056900000114243CBF46.png" width="680" height="136" style="display:inline-block; margin:4px;width:17.997cm;height:3.586cm;" class="odt-zoomable" data-zoom-src="images/100000000000056900000114243CBF46.png" /></td></tr></table>
+<p>A pasta [src] contém agora apenas o ficheiro de configuração do Spring [spring-config.xml]. Anteriormente, continha também o código-fonte das classes Java. Esses elementos desapareceram, tendo sido substituídos pelas suas versões compiladas, colocadas nos arquivos [personnes-*.jar], apresentados em [1]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000056900000114243CBF46.png" width="680" height="136" style="display:inline-block; margin:4px;width:17.997cm;height:3.586cm;" class="odt-zoomable" data-zoom-src="images/100000000000056900000114243CBF46.png" /></td></tr></table>
 
-<p>O projeto [mvc-personnes-02B] foi configurado para incluir os arquivos [personnes-*.jar] no seu <em>ClassPath</em>.</p>
-<p><span style="color: #000000">Implementamos o projeto web [mvc-personnes-02B] no Tomcat:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000015C0000008D0075AC9C.png" width="244" height="99" style="display:inline-block; margin:4px;width:6.451cm;height:2.614cm;" class="odt-zoomable" data-zoom-src="images/100000000000015C0000008D0075AC9C.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000013500000053B64772D2.png" width="216" height="58" style="display:inline-block; margin:4px;width:5.72cm;height:1.536cm;" class="odt-zoomable" data-zoom-src="images/100000000000013500000053B64772D2.png" /></td></tr></table>
+<p>O projeto [mvc-personnes-02B] foi configurado para incluir os arquivos [personnes-*.jar ] no seu <em>ClassPath</em>.</p>
+<p><span style="color: #000000">Estamos a implementar o projeto web [mvc-personnes-02B] no Tomcat:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015C0000008D0075AC9C.png" width="244" height="99" style="display:inline-block; margin:4px;width:6.451cm;height:2.611cm;" class="odt-zoomable" data-zoom-src="images/100000000000015C0000008D0075AC9C.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000013500000053B64772D2.png" width="216" height="58" style="display:inline-block; margin:4px;width:5.72cm;height:1.54cm;" class="odt-zoomable" data-zoom-src="images/100000000000013500000053B64772D2.png" /></td></tr></table>
 
 <p>Para testar o projeto, iniciamos o Tomcat e, em seguida, acedemos à URL [http://localhost:8080/personnes02B]:</p>
 <p><img src="images/100000000000029A0000010DB46373D4.png" width="466" height="188" style="width:12.33cm;height:4.979cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029A0000010DB46373D4.png" /></p>
 <p>Convidamos o leitor a realizar testes adicionais.</p>
-<p>Na versão com base de dados, iremos alterar as camadas [service] e [dao]. Pretendemos demonstrar que bastará substituir os arquivos [personnes-dao.jar] e [personnes-service.jar] do projeto anterior pelos novos arquivos para que a nossa aplicação passe a funcionar com uma base de dados. Não será necessário alterar os arquivos da camada [web] nem da camada [entities].</p>
+<p>Na versão com base de dados, vamos alterar as camadas [service] e [dao]. Pretendemos demonstrar que bastará, então, substituir no projeto anterior os arquivos [personnes-dao.jar] e [personnes-service.jar] pelos novos arquivos para que a nossa aplicação passe a funcionar com uma base de dados. Não teremos de alterar os ficheiros da camada [web] nem da camada [entites].</p>
 
 
 

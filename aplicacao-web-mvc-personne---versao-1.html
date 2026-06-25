@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/pt-java-web-mvc-mai-2006/aplicacao-web-mvc-pessoa---versao-1.html">
+        <link rel="canonical" href="https://stahe.github.io/pt-java-web-mvc-mai-2006/aplicacao-web-mvc-personne---versao-1.html">
       
       
-        <link rel="prev" href="desenvolvimento-mvc-modelo-visao-controlador.html">
+        <link rel="prev" href="desenvolvimento-mvc-modelo---vista---controlador.html">
       
       
-        <link rel="next" href="aplicacao-web-mvc-person---versao-2.html">
+        <link rel="next" href="aplicacao-web-mvc-personne---versao-2.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>5. Aplicação Web MVC [pessoa] – Versão 1 - Fundamentos do desenvolvimento web MVC em Java através de exemplos</title>
+        <title>5. Aplicação web MVC [personne] – versão 1 - Fundamentos do desenvolvimento web MVC em Java através de exemplos</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#5-aplicacao-web-mvc-pessoa-versao-1" class="md-skip">
+        <a href="#5-aplicacao-web-mvc-personne-versao-1" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              5. Aplicação Web MVC [pessoa] – Versão 1
+              5. Aplicação web MVC [personne] – versão 1
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="ferramentas-utilizadas-neste-documento.html" class="md-nav__link">
+      <a href="as-ferramentas-utilizadas-neste-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Ferramentas utilizadas neste documento
+    2. As ferramentas utilizadas neste documento
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="desenvolvimento-mvc-modelo-visao-controlador.html" class="md-nav__link">
+      <a href="desenvolvimento-mvc-modelo---vista---controlador.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Desenvolvimento MVC (Modelo–Visão–Controlador)
+    4. Desenvolvimento MVC (Modelo – Vista – Controlador)
   
 
     
@@ -427,7 +429,7 @@
   <span class="md-ellipsis">
     
   
-    5. Aplicação Web MVC [pessoa] – Versão 1
+    5. Aplicação web MVC [personne] – versão 1
   
 
     
@@ -438,14 +440,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="aplicacao-web-mvc-pessoa---versao-1.html" class="md-nav__link md-nav__link--active">
+      <a href="aplicacao-web-mvc-personne---versao-1.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Aplicação Web MVC [pessoa] – Versão 1
+    5. Aplicação web MVC [personne] – versão 1
   
 
     
@@ -504,10 +506,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#54-configuracao-da-aplicacao-web-person1" class="md-nav__link">
+  <a href="#54-configuracao-da-aplicacao-web-personne1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.4. Configuração da aplicação web [person1]
+        5.4. Configuração da aplicação web [personne1]
       
     </span>
   </a>
@@ -515,22 +517,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#55-o-codigo-da-vista" class="md-nav__link">
+  <a href="#55-o-codigo-das-vistas" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.5. O código da vista
+        5.5. O código das vistas
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="5.5. O código da vista">
+    <nav class="md-nav" aria-label="5.5. O código das vistas">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#551-a-vista-form" class="md-nav__link">
+  <a href="#551-a-vista-formulaire" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.5.1. A vista [form]
+        5.5.1. A vista [formulaire]
       
     </span>
   </a>
@@ -538,10 +540,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#552-a-vista-response" class="md-nav__link">
+  <a href="#552-a-vista-reponse" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.5.2. A vista [response]
+        5.5.2. A vista [reponse]
       
     </span>
   </a>
@@ -549,10 +551,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#553-a-vista-errors" class="md-nav__link">
+  <a href="#553-a-vista-erreurs" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.5.3. A vista [errors]
+        5.5.3. A vista [erreurs]
       
     </span>
   </a>
@@ -565,10 +567,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#56-testar-vistas" class="md-nav__link">
+  <a href="#56-testes-das-vistas" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.6. Testar vistas
+        5.6. Testes das vistas
       
     </span>
   </a>
@@ -632,10 +634,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#575-o-metodo-dovalidationform" class="md-nav__link">
+  <a href="#575-o-metodo-dovalidationformulaire" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.7.5. O método [doValidationForm]
+        5.7.5. O método [doValidationFormulaire]
       
     </span>
   </a>
@@ -648,10 +650,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#58-testes" class="md-nav__link">
+  <a href="#58-tests" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5.8. Testes
+        5.8. Tests
       
     </span>
   </a>
@@ -673,14 +675,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-2.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Aplicação Web MVC [person] – Versão 2
+    6. Aplicação web MVC [personne] – versão 2
   
 
     
@@ -700,14 +702,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-3.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-3.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Aplicação Web MVC [person] – Versão 3
+    7. Aplicação web MVC [personne] – versão 3
   
 
     
@@ -754,14 +756,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-4.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-4.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Aplicação Web MVC [person] – Versão 4
+    9. Aplicação web MVC [personne] – versão 4
   
 
     
@@ -781,14 +783,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-5.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-5.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Aplicação Web MVC [person] – Versão 5
+    10. Aplicação web MVC [personne] – versão 5
   
 
     
@@ -808,14 +810,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-6.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Aplicação Web MVC [person] – Versão 6
+    11. Aplicação web MVC [personne] – versão 6
   
 
     
@@ -835,14 +837,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-person---versao-7.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-7.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Aplicação Web MVC [person] – Versão 7
+    12. Aplicação web MVC [personne] – versão 7
   
 
     
@@ -862,14 +864,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-pessoa---versao-8.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-personne---versao-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Aplicação Web MVC [pessoa] – Versão 8
+    13. Aplicação web MVC [personne] – versão 8
   
 
     
@@ -889,14 +891,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-1.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 1
+    14. Aplicação web MVC numa arquitetura de três camadas – Exemplo 1
   
 
     
@@ -943,14 +945,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-2.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 2
+    16. Aplicação web MVC numa arquitetura de três camadas – Exemplo 2
   
 
     
@@ -970,14 +972,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-3---sgbd-firebird.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-3---sgbd-firebird.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    17. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 3 – SGBD Firebird
+    17. Aplicação web MVC numa arquitetura de três camadas – Exemplo 3 – SGBD Firebird
   
 
     
@@ -997,14 +999,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-4-postgres.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-4-postgres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    18. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 4, Postgres
+    18. Aplicação web MVC numa arquitetura de três camadas – Exemplo 4, Postgres
   
 
     
@@ -1024,14 +1026,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-5-mysql.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-5-mysql.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 5, MySQL
+    19. Aplicação web MVC numa arquitetura de três camadas – Exemplo 5, MySQL
   
 
     
@@ -1051,14 +1053,14 @@
   
   
     <li class="md-nav__item">
-      <a href="aplicacao-web-mvc-numa-arquitetura-de-3-camadas---exemplo-6-sql-server-express.html" class="md-nav__link">
+      <a href="aplicacao-web-mvc-numa-arquitetura-de-tres-camadas---exemplo-6-sql-server-express.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    20. Aplicação Web MVC numa arquitetura de 3 camadas – Exemplo 6, SQL Server Express
+    20. Aplicação web MVC numa arquitetura de três camadas – Exemplo 6, SQL Server Express
   
 
     
@@ -1142,21 +1144,21 @@
 
 
 
-<h1 id="5-aplicacao-web-mvc-pessoa-versao-1">5. <span style="color: #365f91">Aplicação Web MVC [pessoa] – Versão 1</span></h1>
-<p><a id="personne1-fonctionnement"></a></p>
+<h1 id="5-aplicacao-web-mvc-personne-versao-1">5. <span style="color: #365f91">Aplicação web MVC [personne] – versão 1</span></h1>
+<p><span id="personne1-fonctionnement" name="personne1-fonctionnement" class="odt-bookmark-anchor"></span></p>
 <h2 id="51-as-vistas-da-aplicacao">5.1. <span style="color: #4f81bd">As vistas da aplicação</span></h2>
-<p>A aplicação utiliza o formulário dos exemplos anteriores. A primeira página da aplicação é a seguinte:</p>
-<p><img src="images/10000000000001EF000001054C146AFF.png" width="344" height="182" style="width:9.11cm;height:4.803cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EF000001054C146AFF.png" /></p>
-<p>Chamaremos a esta vista a vista [form]. Se as entradas estiverem corretas, são apresentadas numa vista que será chamada [response]:</p>
+<p>A aplicação retoma o formulário utilizado nos exemplos anteriores. A primeira página da aplicação é a seguinte:</p>
+<p><img src="images/10000000000001EF000001054C146AFF.png" width="344" height="183" style="width:9.11cm;height:4.83cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EF000001054C146AFF.png" /></p>
+<p>Chamaremos a esta vista a vista [formulaire]. Se forem introduzidos dados corretos, estes são apresentados numa vista que será designada por [réponse]:</p>
 <p><img src="images/100000000000055B000001C9A829A385.png" width="680" height="227" style="width:17.997cm;height:5.999cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000055B000001C9A829A385.png" /></p>
-<p>Se as entradas estiverem incorretas, os erros são apresentados numa vista chamada [erros]:</p>
-<p><img src="images/1000000000000554000001C1D1104DBD.png" width="680" height="224" style="width:17.997cm;height:5.923cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000554000001C1D1104DBD.png" /></p>
+<p>Se as entradas estiverem incorretas, os erros são assinalados numa vista denominada [erreurs]:</p>
+<p><img src="images/1000000000000554000001C1D1104DBD.png" width="680" height="224" style="width:17.997cm;height:5.925cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000554000001C1D1104DBD.png" /></p>
 <h2 id="52-arquitetura-da-aplicacao">5.2. <span style="color: #4f81bd">Arquitetura da aplicação</span></h2>
-<p>A aplicação web [person1] terá a seguinte arquitetura:</p>
+<p>A aplicação web [personne1] terá a seguinte arquitetura:</p>
 <p><img src="images/100000000000038B00000152145C92CE.png" width="454" height="169" style="width:12cm;height:4.471cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000038B00000152145C92CE.png" /></p>
-<p>Trata-se de uma arquitetura de camada única: não existem camadas [business] ou [DAO], apenas uma camada [web]. [ServletPersonne] é o controlador da aplicação que trata de todos os pedidos dos clientes. Para responder a esses pedidos, utiliza uma das três vistas [form, response, errors].</p>
-<p>Precisamos de determinar como o controlador [ServletPersonne] determina a ação que deve realizar ao receber uma solicitação do utilizador. Uma solicitação do cliente é um fluxo HTTP que difere consoante seja feita com um comando GET ou POST.</p>
-<p><strong>Pedido GET</strong></p>
+<p>Esta arquitetura é de camada única: não existem camadas [métier] ou [dao], apenas uma camada [web]. [ServletPersonne] é o controlador da aplicação que processa todos os pedidos dos clientes. Para responder a esses pedidos, utiliza uma das três vistas [formulaire, réponse, erreurs].</p>
+<p>Temos de determinar como é que o controlador [ServletPersonne] determina a ação que deve realizar ao receber uma solicitação de um utilizador. Uma solicitação do cliente é um fluxo HTTP que varia consoante seja efetuada com um comando GET ou POST.</p>
+<p><strong>Solicitação GET</strong></p>
 <p>Neste caso, o fluxo HTTP tem o seguinte aspeto:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
@@ -1170,7 +1172,7 @@
 <span class="normal"><a href="#__codelineno-0-10">10</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a><span class="n">GET</span> <span class="o">/</span><span class="n">URL</span> <span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2"></a><span class="n">Host</span><span class="p">:</span> <span class="n">localhost</span><span class="p">:</span><span class="mi">8080</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">Mozilla</span><span class="o">/</span><span class="mf">5.0</span> <span class="p">(</span><span class="n">Windows</span><span class="p">;</span> <span class="n">U</span><span class="p">;</span> <span class="n">Windows</span> <span class="n">NT</span> <span class="mf">5.1</span><span class="p">;</span> <span class="n">fr</span><span class="p">;</span> <span class="n">rv</span><span class="p">:</span><span class="mf">1.8.0.3</span><span class="p">)</span> <span class="n">Gecko</span><span class="o">/</span><span class="mi">20060426</span> <span class="n">Firefox</span><span class="o">/</span><span class="mf">1.5.0.3</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="n">Accept</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xhtml</span><span class="o">+</span><span class="n">xml</span><span class="p">,</span><span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span><span class="n">text</span><span class="o">/</span><span class="n">plain</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">image</span><span class="o">/</span><span class="n">png</span><span class="p">,</span><span class="o">*/*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.5</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a><span class="n">Accept</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xhtml</span><span class="o">+</span><span class="n">xml</span><span class="p">,</span><span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span><span class="n">text</span><span class="o">/</span><span class="n">plain</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">image</span><span class="o">/</span><span class="n">png</span><span class="p">,</span><span class="o">*/*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span><span class="mi">5</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Language</span><span class="p">:</span> <span class="n">fr</span><span class="o">-</span><span class="n">fr</span><span class="p">,</span><span class="n">fr</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">en</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span><span class="n">en</span><span class="o">-</span><span class="n">us</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.4</span><span class="p">,</span><span class="n">de</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.2</span>
 <a id="__codelineno-0-6" name="__codelineno-0-6"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span><span class="n">deflate</span>
 <a id="__codelineno-0-7" name="__codelineno-0-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Charset</span><span class="p">:</span> <span class="n">ISO</span><span class="o">-</span><span class="mi">8859</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="n">utf</span><span class="o">-</span><span class="mi">8</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span><span class="o">*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.7</span>
@@ -1181,17 +1183,17 @@
 <p>A linha 1 especifica o URL solicitado, por exemplo:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>GET /personne1/ HTTP/1.1
 </code></pre></div>
-<p>Esta URL pode ser utilizada para especificar a ação a ser executada. Podem ser utilizados vários métodos:</p>
+<p>É possível utilizar esta URL para especificar a ação a realizar. Podem ser utilizados vários métodos:</p>
 <ol>
-  <li>Um parâmetro de URL especifica a ação, por exemplo [/app?action=add&amp;id=4]. Aqui, o parâmetro [action] indica ao controlador qual a ação que está a ser solicitada.
+  <li>um parâmetro da URL especifica a ação, por exemplo, [/appli?action=ajouter&amp;id=4]. Aqui, o parâmetro [action] indica ao controlador a ação que lhe é solicitada.
   </li>
-  <li>O último elemento da URL especifica a ação, por exemplo [/app/add?id=4]. Aqui, o último elemento da URL [/add] é utilizado pelo controlador para determinar a ação que deve executar.
+  <li>o último elemento da URL especifica a ação, por exemplo, [/appli/ajouter?id=4]. Aqui, o último elemento da URL [/ajouter] é utilizado pelo controlador para determinar a ação que deve realizar.
   </li>
 </ol>
 
-<p>Existem outras soluções possíveis. As duas mencionadas acima são comuns.</p>
+<p>Existem outras soluções possíveis. As duas anteriores são comuns.</p>
 <p><strong>Pedido POST</strong></p>
-<p>Neste caso, o fluxo HTTP é o seguinte:</p>
+<p>Neste caso, o fluxo HTTP tem o seguinte aspeto:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-2-3"> 3</a></span>
@@ -1209,13 +1211,13 @@
 <span class="normal"><a href="#__codelineno-2-15">15</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="n">POST</span> <span class="o">/</span><span class="n">URL</span> <span class="n">HTTP</span><span class="o">/</span><span class="mf">1.1</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="n">Host</span><span class="p">:</span> <span class="n">localhost</span><span class="p">:</span><span class="mi">8080</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="n">User</span><span class="o">-</span><span class="n">Agent</span><span class="p">:</span> <span class="n">Mozilla</span><span class="o">/</span><span class="mf">5.0</span> <span class="p">(</span><span class="n">Windows</span><span class="p">;</span> <span class="n">U</span><span class="p">;</span> <span class="n">Windows</span> <span class="n">NT</span> <span class="mf">5.1</span><span class="p">;</span> <span class="n">fr</span><span class="p">;</span> <span class="n">rv</span><span class="p">:</span><span class="mf">1.8.0.3</span><span class="p">)</span> <span class="n">Gecko</span><span class="o">/</span><span class="mi">20060426</span> <span class="n">Firefox</span><span class="o">/</span><span class="mf">1.5.0.3</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="n">Accept</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xhtml</span><span class="o">+</span><span class="n">xml</span><span class="p">,</span><span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span><span class="n">text</span><span class="o">/</span><span class="n">plain</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">image</span><span class="o">/</span><span class="n">png</span><span class="p">,</span><span class="o">*/*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.5</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="n">Accept</span><span class="p">:</span> <span class="n">text</span><span class="o">/</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xml</span><span class="p">,</span><span class="n">application</span><span class="o">/</span><span class="n">xhtml</span><span class="o">+</span><span class="n">xml</span><span class="p">,</span><span class="n">text</span><span class="o">/</span><span class="n">html</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span><span class="n">text</span><span class="o">/</span><span class="n">plain</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">image</span><span class="o">/</span><span class="n">png</span><span class="p">,</span><span class="o">*/*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span><span class="mi">5</span>
 <a id="__codelineno-2-5" name="__codelineno-2-5"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Language</span><span class="p">:</span> <span class="n">fr</span><span class="o">-</span><span class="n">fr</span><span class="p">,</span><span class="n">fr</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span><span class="n">en</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span><span class="n">en</span><span class="o">-</span><span class="n">us</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.4</span><span class="p">,</span><span class="n">de</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.2</span>
 <a id="__codelineno-2-6" name="__codelineno-2-6"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Encoding</span><span class="p">:</span> <span class="n">gzip</span><span class="p">,</span><span class="n">deflate</span>
 <a id="__codelineno-2-7" name="__codelineno-2-7"></a><span class="n">Accept</span><span class="o">-</span><span class="n">Charset</span><span class="p">:</span> <span class="n">ISO</span><span class="o">-</span><span class="mi">8859</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span><span class="n">utf</span><span class="o">-</span><span class="mi">8</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span><span class="o">*</span><span class="p">;</span><span class="n">q</span><span class="o">=</span><span class="mf">0.7</span>
 <a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="n">Keep</span><span class="o">-</span><span class="n">Alive</span><span class="p">:</span> <span class="mi">300</span>
 <a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="n">Connection</span><span class="p">:</span> <span class="n">keep</span><span class="o">-</span><span class="n">alive</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="n">Referer</span><span class="p">:</span> <span class="n">http</span><span class="p">:</span><span class="o">//</span><span class="n">localhost</span><span class="p">:</span><span class="mi">8080</span><span class="o">/</span><span class="n">personne1</span><span class="o">/</span><span class="n">main</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="n">Referer</span><span class="p">:</span> <span class="n">http</span><span class="p">:</span><span class="o">//</span><span class="n">localhost</span><span class="p">:</span><span class="mi">8080</span><span class="o">/</span><span class="n">pessoa1</span><span class="o">/</span><span class="n">main</span>
 <a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="n">Cookie</span><span class="p">:</span> <span class="n">JSESSIONID</span><span class="o">=</span><span class="mi">9</span><span class="n">F5E5BFA29643FC6B1601EEED907E1F9</span>
 <a id="__codelineno-2-12" name="__codelineno-2-12"></a><span class="n">Content</span><span class="o">-</span><span class="n">Type</span><span class="p">:</span> <span class="n">application</span><span class="o">/</span><span class="n">x</span><span class="o">-</span><span class="n">www</span><span class="o">-</span><span class="n">form</span><span class="o">-</span><span class="n">urlencoded</span>
 <a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="n">Content</span><span class="o">-</span><span class="n">Length</span><span class="p">:</span> <span class="mi">43</span>
@@ -1225,25 +1227,25 @@
 <p>A linha 1 especifica o URL solicitado, por exemplo:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>POST /personne1/main HTTP/1.1
 </code></pre></div>
-<p>Esta URL pode ser utilizada para especificar a ação a ser executada, tal como acontece com o GET. No caso do GET, o parâmetro [action] era incluído na URL. O mesmo pode acontecer aqui, como em:</p>
+<p>É possível utilizar esta URL para especificar a ação a realizar, tal como no caso do GET. No caso do GET, o parâmetro [action] estava integrado no URL. Isso também pode ser o caso aqui, como em:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>POST /appli?action=ajouter&amp;id=4 HTTP/1.1
 </code></pre></div>
-<p>No entanto, o parâmetro [action] também pode ser incluído nos parâmetros enviados (linha 15 acima), como em:</p>
+<p>Mas o parâmetro [action] também pode estar incluído nos parâmetros enviados (linha 15 acima), tal como em:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>POST /appli HTTP/1.1
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>...
 <a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>[ligne vide]
 <a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>action=ajouter&amp;id=4
 </code></pre></div>
-<p>A seguir, utilizaremos estas diferentes técnicas para indicar ao controlador o que fazer:</p>
+<p>A seguir, utilizaremos estas diferentes técnicas para indicar ao controlador o que deve fazer:</p>
 <ul>
-  <li>incluir o parâmetro <i>de ação </i>no URL solicitado:
+  <li>integrar o parâmetro <i>action </i>no URL solicitado:
   </li>
 </ul>
 
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>POST /appli?action=ajouter&amp;id=4 HTTP/1.1
 </code></pre></div>
 <ul>
-  <li>Envie o parâmetro <i>de ação</i>:
+  <li>enviar o parâmetro <i>action</i>:
   </li>
 </ul>
 
@@ -1253,41 +1255,41 @@
 <a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>action=ajouter&amp;id=4
 </code></pre></div>
 <ul>
-  <li>Utilize o último elemento do URL como nome da ação:
+  <li>utilizar o último elemento do URL como nome da ação:
   </li>
 </ul>
 
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>POST /appli/ajouter?id=4 HTTP/1.1
 </code></pre></div>
 <h2 id="53-o-projeto-eclipse">5.3. <span style="color: #4f81bd">O projeto Eclipse</span></h2>
-<p>Para criar o projeto Eclipse [mvc-personne-01] para a aplicação web [personne1], siga o procedimento descrito na secção<a href="#creation-projet-web"><u><span style="color: #0563c1"> 3.1</span></u></a>. </p>
-<p><img src="images/10000000000002640000010B131B52DA.png" width="428" height="187" style="width:11.329cm;height:4.942cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002640000010B131B52DA.png" /></p>
-<p>Não vamos manter o contexto predefinido [mvc-personne-01]. Vamos escolher [personne1], conforme mostrado abaixo:</p>
-<p><img src="images/10000000000000C5000000F3462229B7.png" width="138" height="170" style="width:3.649cm;height:4.501cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C5000000F3462229B7.png" /></p>
-<p>O resultado é o seguinte:</p>
-<p><img src="images/10000000000000E9000000F6899FBB3D.png" width="163" height="172" style="width:4.309cm;height:4.549cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E9000000F6899FBB3D.png" /></p>
-<p>Se pretender alterar o contexto da aplicação web, utilize a opção [clique com o botão direito do rato no projeto -&gt; Propriedades -&gt; J2EE]:</p>
-<p><img src="images/1000000000000212000000C675DC7075.png" width="267" height="100" style="width:7.061cm;height:2.639cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000212000000C675DC7075.png" /></p>
-<p>Introduza o novo contexto em [1].</p>
-<p>Vamos criar uma subpasta [vues] na pasta [WEB-INF]: [clique com o botão direito do rato em WEB-INF -&gt; Novo -&gt; Pasta]:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000219000000E31AA38D2B.png" width="376" height="159" style="display:inline-block; margin:4px;width:9.94cm;height:4.202cm;" class="odt-zoomable" data-zoom-src="images/1000000000000219000000E31AA38D2B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000EA00000120ED3E02DE.png" width="164" height="201" style="display:inline-block; margin:4px;width:4.33cm;height:5.329cm;" class="odt-zoomable" data-zoom-src="images/10000000000000EA00000120ED3E02DE.png" /></td></tr></table>
+<p>Para criar o projeto Eclipse [mvc-personne-01] da aplicação web [personne1], siga os passos descritos no parágrafo<a href="nocoes-basicas-de-desenvolvimento-web-em-java.html#creation-projet-web"><u><span style="color: #0563c1"> 3.1</span></u></a>. </p>
+<p><img src="images/10000000000002640000010B131B52DA.png" width="428" height="187" style="width:11.329cm;height:4.941cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002640000010B131B52DA.png" /></p>
+<p>Não se manterá o contexto [mvc-personne-01] proposto por predefinição. Escolher-se-á [personne1], conforme indicado abaixo:</p>
+<p><img src="images/10000000000000C5000000F3462229B7.png" width="138" height="170" style="width:3.649cm;height:4.5cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C5000000F3462229B7.png" /></p>
+<p>O resultado obtido é o seguinte:</p>
+<p><img src="images/10000000000000E9000000F6899FBB3D.png" width="163" height="172" style="width:4.309cm;height:4.56cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E9000000F6899FBB3D.png" /></p>
+<p>Se, por acaso, se pretender alterar o contexto da aplicação web, utilizar-se-á a opção [clic droit sur projet -&gt; Properties -&gt; J2EE]:</p>
+<p><img src="images/1000000000000212000000C675DC7075.png" width="267" height="101" style="width:7.061cm;height:2.679cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000212000000C675DC7075.png" /></p>
+<p>Indicaremos o novo contexto em [1].</p>
+<p>Vamos criar uma subpasta [vues] na pasta [WEB-INF]: [clic droit sur WEB-INF -&gt; New -&gt; Folder]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000219000000E31AA38D2B.png" width="376" height="159" style="display:inline-block; margin:4px;width:9.94cm;height:4.2cm;" class="odt-zoomable" data-zoom-src="images/1000000000000219000000E31AA38D2B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000EA00000120ED3E02DE.png" width="164" height="201" style="display:inline-block; margin:4px;width:4.33cm;height:5.33cm;" class="odt-zoomable" data-zoom-src="images/10000000000000EA00000120ED3E02DE.png" /></td></tr></table>
 
-<p>O novo projeto tem agora o seguinte aspeto:</p>
-<p><img src="images/100000000000015F00000137A476AFDB.png" width="160" height="142" style="width:4.24cm;height:3.757cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015F00000137A476AFDB.png" /></p>
+<p>O novo projeto é agora este:</p>
+<p><img src="images/100000000000015F00000137A476AFDB.png" width="160" height="153" style="width:4.24cm;height:4.06cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015F00000137A476AFDB.png" /></p>
 <p>Quando estiver concluído, o projeto ficará assim:</p>
-<p><img src="images/10000000000000E30000017F6F0446E5.png" width="159" height="268" style="width:4.2cm;height:7.086cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E30000017F6F0446E5.png" /></p>
+<p><img src="images/10000000000000E30000017F6F0446E5.png" width="159" height="268" style="width:4.2cm;height:7.091cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E30000017F6F0446E5.png" /></p>
 <ul>
   <li>O controlador [ServletPersonne] encontra-se na pasta [src]
   </li>
-  <li>As páginas JSP para as visualizações [form, response, errors] encontram-se na pasta [WEB-INF/vues], o que impede o utilizador de aceder diretamente a elas, como se pode ver no exemplo abaixo:
+  <li>As páginas JSP das vistas [formulaire, réponse, erreurs] encontram-se na pasta [WEB-INF/vues], o que impede o utilizador de as aceder diretamente, como mostra o exemplo abaixo:
   </li>
 </ul>
 
-<p><img src="images/100000000000029F000000EF08A5DE13.png" width="470" height="167" style="width:12.43cm;height:4.427cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029F000000EF08A5DE13.png" /></p>
-<p>Vamos agora descrever os vários componentes da aplicação web [/personne1]. O leitor é convidado a criá-los à medida que lê.</p>
-<p><a id="personne1-web-xml"></a></p>
-<h2 id="54-configuracao-da-aplicacao-web-person1">5.4. <span style="color: #4f81bd">Configuração da aplicação web [person1]</span></h2>
-<p>O ficheiro <strong>web.xml</strong> para a aplicação <strong>/person1</strong> será o seguinte:</p>
+<p><img src="images/100000000000029F000000EF08A5DE13.png" width="470" height="167" style="width:12.43cm;height:4.431cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029F000000EF08A5DE13.png" /></p>
+<p>Passamos agora a descrever os diferentes componentes da aplicação web [/personne1]. O leitor é convidado a criá-los à medida que avança na leitura.</p>
+<p><span id="personne1-web-xml" name="personne1-web-xml" class="odt-bookmark-anchor"></span></p>
+<h2 id="54-configuracao-da-aplicacao-web-personne1">5.4. <span style="color: #4f81bd">Configuração da aplicação web [personne1]</span></h2>
+<p>O ficheiro <strong>web.xml</strong> da aplicação <strong>/pessoa1</strong> será o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;?</span><span style="color:#3f7f7f">xml </span><span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;1.0&quot; </span><span style="color:#7f007f">encoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;UTF-8&quot;</span><span style="color:#008080">?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">web-app </span><span style="color:#7f007f">id</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;WebApp_ID&quot; </span><span style="color:#7f007f">version</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;2.4&quot;</span></span></span>
@@ -1321,38 +1323,38 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">param-value</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">init-param</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">servlet</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!--  Mapping ServletPersonne--&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!--  Mapeamento ServletPersonne--&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">servlet-mapping</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">servlet-name</span><span style="color:#008080">&gt;</span><span style="color:#000000">personne</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">servlet-name</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">url-pattern</span><span style="color:#008080">&gt;</span><span style="color:#000000">/main</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">url-pattern</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">servlet-mapping</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!--  welcome files --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!--  ficheiros de boas-vindas --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">welcome-file-list</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">welcome-file</span><span style="color:#008080">&gt;</span><span style="color:#000000">index.jsp</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">welcome-file</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">welcome-file-list</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">web-app</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 </code></pre></div>
 
 <p>O que diz este ficheiro de configuração?</p>
 <ul>
-  <li>linhas 34–37: a URL <b>/main </b>é tratada pelo servlet chamado <b>person</b>
+  <li>linhas 34-37: o URL <b>/main </b>é processado pelo servlet denominado <b>«pessoa»</b>
   </li>
-  <li>linhas 10-13: o servlet chamado <b>«person» </b>é uma instância da classe [ServletPersonne]
+  <li>linhas 10-13: o servlet denominado <b>«pessoa» </b>é uma instância da classe [ServletPersonne]
   </li>
-  <li>linhas 14–19: definem um parâmetro de configuração chamado [urlResponse]. Esta é a URL da vista [response].
+  <li>linhas 14-19: definem um parâmetro de configuração denominado [urlReponse]. Trata-se da URL da vista [réponse].
   </li>
-  <li>Linhas 20–25: definem um parâmetro de configuração chamado [urlErrors]. Esta é a URL da vista [errors].
+  <li>linhas 20-25: definem um parâmetro de configuração denominado [urlErreurs]. Trata-se da URL da vista [erreurs].
   </li>
-  <li>Linhas 26–31: definem um parâmetro de configuração chamado [urlForm]. Esta é a URL da vista [form].
+  <li>linhas 26-31: definem um parâmetro de configuração denominado [urlFormulaire]. Trata-se do URL da vista [formulaire].
   </li>
-  <li>Linha 40: [index.jsp] será a página inicial da aplicação.
+  <li>linha 40: [index.jsp] será a página inicial da aplicação.
   </li>
 </ul>
 
-<p>As URLs das páginas JSP para as vistas [form, response, errors] são definidas individualmente por um parâmetro de configuração. Isto permite que sejam movidas sem necessidade de recompilar a aplicação.</p>
-<p>Quando o utilizador aceder ao URL [/person1], o ficheiro [index.jsp] enviará a resposta (ficheiro da página inicial, linha 40). Este ficheiro encontra-se na raiz da pasta [WebContent]:</p>
-<p><img src="images/100000000000007800000050DE6B2C52.png" width="84" height="56" style="width:2.221cm;height:1.482cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000007800000050DE6B2C52.png" /></p>
+<p>As URLs das páginas JSP das vistas [formulaire, réponse, erreurs] são, cada uma, objeto de um parâmetro de configuração. Isto permite movê-las sem ter de recompilar a aplicação.</p>
+<p>Quando o utilizador solicitar a URL [/personne1], será o ficheiro [index.jsp] que enviará a resposta (ficheiro inicial, linha 40). Este ficheiro encontra-se na raiz da pasta [WebContent]:</p>
+<p><img src="images/100000000000007800000050DE6B2C52.png" width="84" height="56" style="width:2.221cm;height:1.48cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000007800000050DE6B2C52.png" /></p>
 <p>O seu conteúdo é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
@@ -1363,7 +1365,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
 </code></pre></div>
 
-<p>A página [index.jsp] redireciona simplesmente o cliente para o URL [/person1/main]. Assim, quando o navegador solicita o URL [/person1], [index.jsp] envia-lhe a seguinte resposta HTTP:</p>
+<p>A página [index.jsp] limita-se a redirecionar o cliente para o URL [/personne1/main].  Assim, quando o navegador solicita a URL [/personne1], a [index.jsp] envia-lhe a seguinte resposta HTTP:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-9-1">1</a></span>
 <span class="normal"><a href="#__codelineno-9-2">2</a></span>
 <span class="normal"><a href="#__codelineno-9-3">3</a></span>
@@ -1373,59 +1375,59 @@
 <span class="normal"><a href="#__codelineno-9-7">7</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1"></a>HTTP/1.x 302 Déplacé Temporairement
 <a id="__codelineno-9-2" name="__codelineno-9-2"></a>Server: Apache-Coyote/1.1
 <a id="__codelineno-9-3" name="__codelineno-9-3"></a>Set-Cookie: JSESSIONID=9F5E5BFA29643FC6B1601EEED907E1F9; Path=/personne1
-<a id="__codelineno-9-4" name="__codelineno-9-4"></a>Location: http://localhost:8080/personne1/main
+<a id="__codelineno-9-4" name="__codelineno-9-4"></a>Location: http://localhost:8080/pessoa1/main
 <a id="__codelineno-9-5" name="__codelineno-9-5"></a>Content-Type: text/html;charset=ISO-8859-1
 <a id="__codelineno-9-6" name="__codelineno-9-6"></a>Content-Length: 0
 <a id="__codelineno-9-7" name="__codelineno-9-7"></a>Date: Thu, 18 May 2006 15:45:23 GMT
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Linha 1: Resposta HTTP/1.1 para instruir o servidor a redirecionar para outro URL
+  <li>linha 1: resposta HTTP/1.1 para indicar ao servidor que se redirecione para outro URL
   </li>
-  <li>Linha 4: O URL para o qual o navegador deve redirecionar
+  <li>linha 4: o URL para o qual o navegador deve ser redirecionado
   </li>
 </ul>
 
-<p>Após esta resposta, o navegador irá solicitar a URL [/person1/main] conforme indicado (linha 4). O ficheiro [web.xml] da aplicação [/person1] especifica que este pedido será tratado pelo controlador [ServletPersonne] (linhas 35–36).</p>
-<h2 id="55-o-codigo-da-vista">5.5. <span style="color: #4f81bd"><strong><span style="color: #4f81bd">O código da vista</span></strong></span></h2>
-<p>Começamos a escrever a aplicação web criando as suas vistas. Estas ajudam a definir as necessidades do utilizador em termos de interface gráfica e podem ser testadas sem o controlador.</p>
-<h3 id="551-a-vista-form">5.5.1. <span style="color: #4f81bd">A vista [form]</span></h3>
-<p>Esta vista destina-se ao formulário utilizado para introduzir o nome e a idade:</p>
-<p><img src="images/10000000000002A10000017CED3BC78C.png" width="337" height="190" style="width:8.904cm;height:5.029cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002A10000017CED3BC78C.png" /></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
-<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>HTML
+<p>Após esta resposta, o navegador irá, portanto, solicitar o URL [/personne1/main], tal como lhe foi solicitado (linha 4). O ficheiro [web.xml] da aplicação [/personne1] indica que este pedido será tratado pelo controlador [ServletPersonne] (linhas 35-36).</p>
+<h2 id="55-o-codigo-das-vistas">5.5. <span style="color: #4f81bd"><strong>O código das vistas</strong></span></h2>
+<p>Começamos a programação da aplicação web pela criação das suas vistas. Estas permitem identificar as necessidades do utilizador em termos de interface gráfica e podem ser testadas sem a presença do controlador.</p>
+<h3 id="551-a-vista-formulaire">5.5.1. <span style="color: #4f81bd">A vista [formulaire]</span></h3>
+<p>Esta vista corresponde ao formulário de introdução do nome e da idade:</p>
+<p><img src="images/10000000000002A10000017CED3BC78C.png" width="337" height="190" style="width:8.904cm;height:5.027cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002A10000017CED3BC78C.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>n°
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>Tipo de HTML</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>nome</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b>função</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>tipo HTML</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>nome</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>função</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>1
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;text&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">txtName</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Introduza o nome</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;text&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">txtNom</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">introdução do nome</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>2
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;text&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">txtIdade</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Introduza a idade</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;text&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">txtAge</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">introdução da idade</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>3
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;submit&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">Envie os valores introduzidos para o servidor na URL /person1/main</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;submit&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">envio dos valores introduzidos para o servidor na URL /pessoa1/main</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>4
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;reset&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">para restaurar a página ao estado em que foi inicialmente recebida pelo navegador</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div markdown="block">
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;input type= &quot;reset &quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">para repor a página no estado em que foi inicialmente recebida pelo navegador</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
 <div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>5
 </code></pre></div>
-</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;button&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">para limpar o conteúdo dos campos de entrada [1] e [2]</div></td></tr></table>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&lt;input type=&quot;button&quot;&gt;</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">para limpar o conteúdo dos campos de introdução de dados [1] e [2]</div></td></tr></table>
 
-<p>É gerado pela página JSP [formulaire.jsp]. O seu modelo é composto pelos seguintes elementos:</p>
+<p>É gerada pela página JSP [formulaire.jsp]. O seu modelo é constituído pelos seguintes elementos:</p>
 <ul>
-  <li>[name]: um nome (String) encontrado nos atributos da sessão associados à chave &quot;name&quot;
+  <li>[nom]: um nome (String) encontrado nos atributos da sessão associados à chave «nom»
   </li>
-  <li>[age]: uma idade (String) encontrada nos atributos da sessão associados à chave &quot;age&quot;
+  <li>[age]: uma idade (String) encontrada nos atributos da sessão associada à chave «idade»
   </li>
 </ul>
 
-<p>A vista [form] é obtida quando o utilizador solicita o URL [/person1/main], ou seja, o URL do controlador [ServletPersonne]. O código da página JSP [formulaire.jsp] que gera a vista [form] é o seguinte:</p>
+<p>A vista [formulaire] é obtida quando o utilizador solicita a URL [/personne1/main], c.a.d. A URL do controlador [ServletPersonne]. O código da página JSP [formulaire.jsp], que gera a vista [formulaire], é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE </span><span style="color:#000080">HTML </span><span style="color:#808080">PUBLIC </span><span style="color:#000080">&quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on récupère les données du modèle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// recuperam-se os dados do modelo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String nom=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String age=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
@@ -1462,35 +1464,35 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">center</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">body</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 </code></pre></div>
 
 <ul>
-  <li>linhas 6-7: A página JSP começa por recuperar os elementos [nome, idade] do seu modelo a partir do pedido. No funcionamento normal da aplicação, o controlador [ServletPersonne] irá construir este modelo.
+  <li>linhas 6-7: a página JSP começa por recuperar, na solicitação [request], os elementos [nom, age] do seu modelo. No funcionamento normal da aplicação, será o controlador [ServletPersonne] que irá construir este modelo.
   </li>
-  <li>linhas 18-38: a página JSP gera um formulário HTML (tag &lt;form&gt;)
+  <li>linhas 18-38: a página JSP irá gerar um formulário HTML (tag &lt;form&gt;)
   </li>
-  <li>linha 18: a tag &lt;form&gt; não possui o atributo <i>action </i>para especificar o URL que irá processar os valores enviados pelo botão [<i>Submit</i>] (linha 32). Os valores do formulário serão então enviados para a URL de onde o formulário foi obtido, ou seja, a URL do controlador [ServletPersonne]. Assim, este controlador é utilizado tanto para gerar o formulário vazio inicialmente solicitado por uma solicitação GET como para processar os dados introduzidos que lhe serão enviados através do botão [Submit].
+  <li>linha 18: a baliza &lt;form&gt; não possui o atributo <i>action </i>para indicar o URL que deverá processar os valores enviados pelo botão [Envoyer] do tipo <i>submit </i>(linha 32). Os valores do formulário serão, então, enviados para a URL a partir da qual o formulário foi obtido, ou seja, a URL do controlador [ServletPersonne]. Assim, este é utilizado tanto para gerar o formulário vazio solicitado inicialmente por um GET como para processar os dados introduzidos que lhe serão enviados através do botão [Envoyer].
   </li>
-  <li>Os valores enviados são os dos campos HTML [txtName] (linha 22), [txtAge] (linha 26) e [action] (linha 37). Este último parâmetro permitirá ao controlador saber o que precisa de fazer.
+  <li>Os valores enviados são os dos campos HTML, [txtNom] (linha 22), [txtAge] (linha 26) e [action] (linha 37). Este último parâmetro permitirá ao controlador saber o que deve fazer.
   </li>
-  <li>Quando o formulário é exibido pela primeira vez, os campos de entrada [txtName] e [txtAge] são inicializados com as variáveis [name] (linha 22) e [age] (linha 26), respetivamente. Estas variáveis obtêm os seus valores a partir dos atributos do pedido (linhas 6–7), que se sabe serem inicializados pelo servlet. É, portanto, o servlet que define o conteúdo inicial dos campos de entrada do formulário.
+  <li>Na exibição inicial do formulário, os campos de introdução de dados [txtNom, txtAge] são inicializados, respetivamente, com as variáveis [nom] (linha 22) e [age] (linha 26). Estas variáveis obtêm os valores dos seus atributos a partir da consulta (linhas 6-7), atributos que sabemos serem inicializados pelo servlet. É, portanto, este último que define o conteúdo inicial dos campos de introdução de dados do formulário.
   </li>
-  <li>Linha 33: O botão [Reset] do tipo [reset] restaura o formulário para o estado em que se encontrava quando o navegador o recebeu.
+  <li>linha 33: o botão [Rétablir], do tipo [reset], permite repor o formulário no estado em que se encontrava quando o navegador o recebeu.
   </li>
-  <li>linha 34: o botão [Limpar] do tipo [reset] não tem atualmente nenhuma função.
+  <li>linha 34: o botão [Effacer], do tipo [reset], não tem, por enquanto, qualquer função.
   </li>
 </ul>
 
-<p>Daqui em diante, referir-nos-emos a esta vista como a vista [form(name, age)] quando quisermos especificar tanto o nome da vista como o seu modelo. Além disso, note que quando o utilizador clica no botão [Submit], os parâmetros [txtName, txtAge] são enviados para o URL [/person1/main].</p>
-<h3 id="552-a-vista-response">5.5.2. <span style="color: #4f81bd">A vista [response]</span></h3>
+<p>Posteriormente, iremos referir-nos a esta vista como a vista [formulaire(nom, age)] quando quisermos especificar tanto o nome da vista como o seu modelo. Além disso, recorde-se que, quando o utilizador clica no botão [Envoyer], os parâmetros [txtNom, txtAge] são enviados para o URL [/personne1/main].</p>
+<h3 id="552-a-vista-reponse">5.5.2. <span style="color: #4f81bd">A vista [reponse]</span></h3>
 <p>Esta vista apresenta os valores introduzidos no formulário quando estes são válidos:</p>
 <p><img src="images/1000000000000559000001C5EA2FEDAD.png" width="680" height="225" style="width:17.997cm;height:5.955cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000559000001C5EA2FEDAD.png" /></p>
-<p>É gerada pela página JSP [reponse.jsp]. O seu modelo é composto pelos seguintes elementos:</p>
+<p>É gerada pela página JSP [reponse.jsp]. O seu modelo é constituído pelos seguintes elementos:</p>
 <ul>
-  <li>[name]: um nome (String) encontrado nos atributos da sessão, associado à chave &quot;name&quot;
+  <li>[nom]: um nome (String) que se encontra nos atributos da sessão, associado à chave «nom»
   </li>
-  <li>[age]: uma idade (String) que se encontra nos atributos da sessão, associada à chave &quot;age&quot;
+  <li>[age]: uma idade (String) que será encontrada nos atributos da sessão, associada à chave «idade»
   </li>
 </ul>
 
@@ -1500,11 +1502,11 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE </span><span style="color:#000080">HTML </span><span style="color:#808080">PUBLIC </span><span style="color:#000080">&quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on récupère les données du modèle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// recuperam-se os dados do modelo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String nom=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String age=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span><span style="color:#000000">Personne</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
@@ -1524,38 +1526,38 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">table</span><span style="color:#008080">&gt;</span><span style="color:#000000">      </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">body</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 </code></pre></div>
 
 <ul>
-  <li>Linhas 6-7: A página JSP começa por recuperar os elementos [name, age] do seu modelo a partir do pedido. Durante o funcionamento normal da aplicação, o controlador [ServletPersonne] irá construir este modelo.
+  <li>linhas 6-7: a página JSP começa por recuperar, na solicitação [request], os elementos [nom, age] do seu modelo. No funcionamento normal da aplicação, será o controlador [ServletPersonne] que irá construir este modelo.
   </li>
-  <li>Os elementos do modelo [name, age] são então exibidos nas linhas 20 e 24
+  <li>Os elementos [nom, age] do modelo são, em seguida, apresentados nas linhas 20 e 24
   </li>
 </ul>
 
-<p>Posteriormente, referimo-nos a esta vista como a vista [response(name, age)].</p>
-<h3 id="553-a-vista-errors">5.5.3. <span style="color: #4f81bd">A vista [errors]</span></h3>
-<p>Esta vista reporta erros de entrada no seguinte formato:</p>
-<p><img src="images/1000000000000562000001CC8B8EA19E.png" width="680" height="227" style="width:17.997cm;height:6.008cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000562000001CC8B8EA19E.png" /></p>
-<p>É gerada pela página JSP [errors.jsp]. O seu modelo é composto pelos seguintes elementos:</p>
+<p>Posteriormente, designamos esta vista como a vista [réponse(nom, age)].</p>
+<h3 id="553-a-vista-erreurs">5.5.3. <span style="color: #4f81bd">A vista [erreurs]</span></h3>
+<p>Esta vista assinala os erros de introdução de dados no formulário:</p>
+<p><img src="images/1000000000000562000001CC8B8EA19E.png" width="680" height="227" style="width:17.997cm;height:6.006cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000562000001CC8B8EA19E.png" /></p>
+<p>É gerada pela página JSP [erreurs.jsp]. O seu modelo é constituído pelos seguintes elementos:</p>
 <ul>
-  <li>[errors]: uma lista (ArrayList) de mensagens de erro que serão encontradas nos atributos da solicitação, associadas à chave &quot;errors&quot;
+  <li>[erreurs]: uma lista (ArrayList) de mensagens de erro que se encontra nos atributos da consulta, associada à chave «erros»
   </li>
 </ul>
 
-<p>O código da página JSP [errors.jsp] é o seguinte:</p>
+<p>O código da página JSP [erreurs.jsp] é o seguinte:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE </span><span style="color:#000080">HTML </span><span style="color:#808080">PUBLIC </span><span style="color:#000080">&quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">import</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java.util.ArrayList&quot; </span><span style="color:#bf5f3f">%&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// on récupère les données du modèle</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// recuperam-se os dados do modelo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ArrayList erreurs=(ArrayList)request.getAttribute(</span><span style="color:#2a00ff">&quot;erreurs&quot;</span><span style="color:#000000">);  </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span><span style="color:#000000">Personne</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
@@ -1566,48 +1568,48 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#bf5f3f">&lt;%</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="font-weight:bold;color:#7f0055">for</span><span style="color:#000000">(</span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> i=0;i&lt;erreurs.size();i++){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            out.println(</span><span style="color:#2a00ff">&quot;&lt;li&gt;&quot;</span><span style="color:#000000"> + (String) erreurs.get(i) + </span><span style="color:#2a00ff">&quot;&lt;/li&gt;\n&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        }</span><span style="color:#3f7f5f">//for</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        }//para</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">ul</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">body</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 </code></pre></div>
 
 <ul>
-  <li>linha 8: a página JSP começa por recuperar o elemento [errors] do seu modelo na solicitação. Este elemento representa um objeto <i>ArrayList </i>contendo elementos <i>String</i>. Estes elementos são mensagens de erro. Durante o funcionamento normal da aplicação, o controlador [ServletPersonne] irá construir este modelo.
+  <li>linha 8: a página JSP começa por recuperar, na solicitação [request], o elemento [erreurs] do seu modelo. Este elemento representa um objeto do tipo <i>ArrayList </i>composto por elementos do tipo <i>String</i>. Estes elementos são mensagens de erro. No funcionamento normal da aplicação, será o controlador [ServletPersonne] que construirá este modelo.
   </li>
-  <li>Linhas 18–22: exibem a lista de mensagens de erro. Para tal, precisamos de escrever código Java no corpo HTML da página. Devemos sempre procurar manter isto ao mínimo para evitar sobrecarregar o código HTML. Veremos mais tarde que existem soluções para reduzir a quantidade de código Java nas páginas JSP.
+  <li>linhas 18-22: apresentam a lista de mensagens de erro. Para tal, é necessário escrever código Java no corpo HTML da página. Deve-se procurar sempre reduzir este código ao mínimo, para não sobrecarregar o código HTML. Veremos mais adiante que existem soluções que permitem reduzir a quantidade de código Java nas páginas JSP.
   </li>
-  <li>Linha 4: Repare na tag de importação para os pacotes necessários à página JSP
+  <li>linha 4: note-se a tag de importação dos pacotes necessários para a página JSP
   </li>
 </ul>
 
-<p>Iremos referir-nos a esta vista como a vista [errors(errors)].</p>
-<h2 id="56-testar-vistas">5.6. <span style="color: #4f81bd">Testar vistas</span></h2>
-<p>É possível testar a validade das páginas JSP sem ter escrito o controlador. Para isso, duas condições devem ser cumpridas:</p>
+<p>Posteriormente, chamamos a esta vista a vista [erreurs(erreurs)].</p>
+<h2 id="56-testes-das-vistas">5.6. <span style="color: #4f81bd">Testes das vistas</span></h2>
+<p>É possível testar a validade das páginas JSP sem ter escrito o controlador. Para tal, são necessárias duas condições:</p>
 <ul>
-  <li>Deve ser possível solicitá-las diretamente a partir da aplicação, sem passar pelo controlador
+  <li>é necessário poder aceder às mesmas diretamente na aplicação, sem passar pelo controlador
   </li>
-  <li>a página JSP deve inicializar o próprio modelo, que normalmente seria construído pelo controlador
+  <li>a página JSP tem de inicializar ela própria o modelo que, normalmente, seria construído pelo controlador
   </li>
 </ul>
 
 <p>Para realizar estes testes, duplicamos as páginas JSP das vistas na pasta [/WebContent/JSP] do projeto Eclipse:</p>
-<p><img src="images/100000000000016B0000015376221697.png" width="181" height="169" style="width:4.8cm;height:4.484cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016B0000015376221697.png" /></p>
-<p>Em seguida, na pasta JSP, as páginas são modificadas da seguinte forma:</p>
-<p>[form.jsp]:</p>
+<p><img src="images/100000000000016B0000015376221697.png" width="181" height="170" style="width:4.8cm;height:4.491cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016B0000015376221697.png" /></p>
+<p>Em seguida, na pasta JSP, as páginas são alteradas da seguinte forma:</p>
+<p>[formulaire.jsp]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- test : on crée le modèle de la page</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- teste: cria-se o modelo da página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  request.setAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;tintin&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  request.setAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;30&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on récupère les données du modèle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// recuperam-se os dados do modelo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String nom=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String age=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
@@ -1617,75 +1619,75 @@
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 </code></pre></div>
 
-<p>As linhas 3–7 foram adicionadas para criar o modelo exigido pelas linhas 11–12.</p>
+<p>As linhas 3-7 foram adicionadas para criar o modelo necessário à página das linhas 11-12.</p>
 <p>[reponse.jsp]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- test : on crée le modèle de la page</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- teste: cria-se o modelo da página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  request.setAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;milou&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  request.setAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">,</span><span style="color:#2a00ff">&quot;10&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on récupère les données du modèle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// recuperam-se os dados do modelo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String nom=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String age=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 </code></pre></div>
 
-<p>As linhas 3–7 foram adicionadas para criar o modelo exigido pela página nas linhas 11–12.</p>
-<p>[errors.jsp]:</p>
+<p>As linhas 3-7 foram adicionadas para criar o modelo necessário para a página das linhas 11-12.</p>
+<p>[erreurs.jsp]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- test : on crée le modèle de la page</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// -- teste: cria-se o modelo da página</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ArrayList&lt;String&gt; erreurs1=</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> ArrayList&lt;String&gt;();</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  erreurs1.add(</span><span style="color:#2a00ff">&quot;erreur1&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  erreurs1.add(</span><span style="color:#2a00ff">&quot;erreur2&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  request.setAttribute(</span><span style="color:#2a00ff">&quot;erreurs&quot;</span><span style="color:#000000">,erreurs1);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// on récupère les données du modèle</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// recuperam-se os dados do modelo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ArrayList erreurs=(ArrayList)request.getAttribute(</span><span style="color:#2a00ff">&quot;erreurs&quot;</span><span style="color:#000000">);  </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 </code></pre></div>
 
-<p>As linhas 3–9 foram adicionadas para criar o modelo exigido pela linha 13.</p>
-<p>Inicie o Tomcat, se ainda não o fez, e, em seguida, solicite os seguintes URLs:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000172000001039A1CE7BC.png" width="259" height="181" style="display:inline-block; margin:4px;width:6.849cm;height:4.794cm;" class="odt-zoomable" data-zoom-src="images/1000000000000172000001039A1CE7BC.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000015F000000B91C25C520.png" width="246" height="129" style="display:inline-block; margin:4px;width:6.5cm;height:3.425cm;" class="odt-zoomable" data-zoom-src="images/100000000000015F000000B91C25C520.png" /></td></tr></table>
+<p>As linhas 3 a 9 foram adicionadas para criar o modelo necessário para a página da linha 13.</p>
+<p>Inicie o Tomcat, se ainda não o tiver feito, e, em seguida, solicite os seguintes URLs:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000172000001039A1CE7BC.png" width="259" height="181" style="display:inline-block; margin:4px;width:6.849cm;height:4.8cm;" class="odt-zoomable" data-zoom-src="images/1000000000000172000001039A1CE7BC.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015F000000B91C25C520.png" width="246" height="130" style="display:inline-block; margin:4px;width:6.5cm;height:3.431cm;" class="odt-zoomable" data-zoom-src="images/100000000000015F000000B91C25C520.png" /></td></tr></table>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000019B000000A5E0885D79.png" width="289" height="116" style="display:inline-block; margin:4px;width:7.65cm;height:3.071cm;" class="odt-zoomable" data-zoom-src="images/100000000000019B000000A5E0885D79.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000019B000000A5E0885D79.png" width="289" height="116" style="display:inline-block; margin:4px;width:7.65cm;height:3.06cm;" class="odt-zoomable" data-zoom-src="images/100000000000019B000000A5E0885D79.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
-<p>Obtemos as visualizações esperadas. Agora que temos uma confiança razoável nas páginas JSP da aplicação, podemos passar à escrita do seu controlador [ServletPersonne].</p>
+<p>Obtenemos, de facto, as visualizações esperadas. Agora que temos uma confiança razoável nas páginas JSP da aplicação, podemos passar à escrita do seu controlador [ServletPersonne].</p>
 <h2 id="57-o-controlador-servletpersonne">5.7. <span style="color: #4f81bd">O controlador [ServletPersonne]</span></h2>
-<p>Resta apenas escrever o núcleo da nossa aplicação web: o controlador. A sua função é:</p>
+<p>Resta escrever o núcleo da nossa aplicação web: o controlador. A sua função consiste em:</p>
 <ul>
   <li>recuperar o pedido do cliente,
   </li>
   <li>processar a ação solicitada pelo cliente,
   </li>
-  <li>enviar a vista apropriada em resposta.
+  <li>enviar, em resposta, a vista adequada.
   </li>
 </ul>
 
-<p>O controlador [ServletPersonne] irá tratar das seguintes ações:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">solicitar</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">solicitação</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">origem</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">processamento</mark></b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">1</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">[GET /pessoa1/mão]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">URL introduzida pelo utilizador</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">- enviar a vista [form] vazia</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">2</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">[POST /person1/hand]</div><div style="margin:0 0 0.5em 0">com os parâmetros [txtName,</div><div style="margin:0 0 0.5em 0">txtAge, action]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">clique no</div><div style="margin:0 0 0.5em 0">[Submit] no</div><div style="margin:0 0 0.5em 0">[formulário]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><div style="margin:0 0 0.5em 0">- verifique os valores dos parâmetros [txtName, txtAge]</div><div style="margin:0 0 0.5em 0">- se estiverem incorretos, enviar a vista [errors(errors)]</div><div style="margin:0 0 0.5em 0">- se estiverem corretos, envie a visualização [response(name,age)]</div></td></tr></table>
+<p>O controlador [ServletPersonne] irá processar as seguintes ações:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">n.º</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">pedido</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">origem</mark></b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b><mark style="background-color: #c0c0c0">processamento</mark></b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">1</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[GET /personne1/main]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">URL introduzida pelo utilizador</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">- enviar a vista [formulaire] vazia</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[POST /personne1/main]</div><div style="margin:0 0 0.5em 0">com os parâmetros [txtNom,</div><div style="margin:0 0 0.5em 0">txtAge, ação] publicados</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">clicando no botão</div><div style="margin:0 0 0.5em 0">[Envoyer] da vista</div><div style="margin:0 0 0.5em 0">[formulaire]</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">- verificar os valores dos parâmetros [txtNom, txtAge]</div><div style="margin:0 0 0.5em 0">- se estiverem incorretos, enviar a vista [erreurs(erreurs)]</div><div style="margin:0 0 0.5em 0">- se estiverem corretos, enviar a vista [reponse(nom,age)]</div></td></tr></table>
 
-<p>A aplicação inicia quando o utilizador solicita o URL [/person1/main]. De acordo com o ficheiro [web.xml] da aplicação (ver Secção<a href="#personne1-web-xml"><u><span style="color: #0563c1"> 5.4</span></u></a>), este pedido é tratado por uma instância da classe <strong>ServletPersonne</strong>, que iremos agora descrever.</p>
+<p>A aplicação inicia quando o utilizador solicita o URL [/personne1/main]. De acordo com o ficheiro [web.xml] da aplicação (ver parágrafo<a href="#personne1-web-xml"><u><span style="color: #0563c1"> 5.4</span></u></a>), este pedido é processado por uma instância do tipo <strong>ServletPersonne,</strong> que descrevemos a seguir.</p>
 <h3 id="571-estrutura-do-controlador">5.7.1. <span style="color: #4f81bd">Estrutura do controlador</span></h3>
 <p>O código do controlador [ServletPersonne] é o seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-16-1"> 1</a></span>
@@ -1751,7 +1753,7 @@
 <a id="__codelineno-16-15" name="__codelineno-16-15"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ServletPersonne</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HttpServlet</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-16-16" name="__codelineno-16-16"></a><span class="p">...</span>
 <a id="__codelineno-16-17" name="__codelineno-16-17"></a>
-<a id="__codelineno-16-18" name="__codelineno-16-18"></a><span class="w">    </span><span class="c1">// init</span>
+<a id="__codelineno-16-18" name="__codelineno-16-18"></a><span class="w">     </span><span class="c1">// inicialização</span>
 <a id="__codelineno-16-19" name="__codelineno-16-19"></a><span class="w">    </span><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;unchecked&quot;</span><span class="p">)</span>
 <a id="__codelineno-16-20" name="__codelineno-16-20"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">init</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-16-21" name="__codelineno-16-21"></a><span class="p">...</span>
@@ -1763,49 +1765,49 @@
 <a id="__codelineno-16-27" name="__codelineno-16-27"></a><span class="p">...</span>
 <a id="__codelineno-16-28" name="__codelineno-16-28"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-16-29" name="__codelineno-16-29"></a>
-<a id="__codelineno-16-30" name="__codelineno-16-30"></a><span class="w">    </span><span class="c1">// initial view display</span>
+<a id="__codelineno-16-30" name="__codelineno-16-30"></a><span class="w">     </span><span class="c1">// exibição da vista inicial</span>
 <a id="__codelineno-16-31" name="__codelineno-16-31"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">doInit</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="p">,</span><span class="w"> </span><span class="n">IOException</span><span class="p">{</span>
 <a id="__codelineno-16-32" name="__codelineno-16-32"></a><span class="p">...</span>
 <a id="__codelineno-16-33" name="__codelineno-16-33"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-16-34" name="__codelineno-16-34"></a>
-<a id="__codelineno-16-35" name="__codelineno-16-35"></a><span class="w">    </span><span class="c1">// form validation</span>
+<a id="__codelineno-16-35" name="__codelineno-16-35"></a><span class="w">     </span><span class="c1">// validação do formulário</span>
 <a id="__codelineno-16-36" name="__codelineno-16-36"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">doValidationFormulaire</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span>
 <a id="__codelineno-16-37" name="__codelineno-16-37"></a><span class="w">            </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="p">,</span><span class="w"> </span><span class="n">IOException</span><span class="p">{</span>
 <a id="__codelineno-16-38" name="__codelineno-16-38"></a><span class="p">...</span>
 <a id="__codelineno-16-39" name="__codelineno-16-39"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-16-40" name="__codelineno-16-40"></a>
-<a id="__codelineno-16-41" name="__codelineno-16-41"></a><span class="w">    </span><span class="c1">// post</span>
+<a id="__codelineno-16-41" name="__codelineno-16-41"></a><span class="w">     </span><span class="c1">// envio</span>
 <a id="__codelineno-16-42" name="__codelineno-16-42"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">doPost</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span>
 <a id="__codelineno-16-43" name="__codelineno-16-43"></a><span class="w">            </span><span class="kd">throws</span><span class="w"> </span><span class="n">IOException</span><span class="p">,</span><span class="w"> </span><span class="n">ServletException</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-16-44" name="__codelineno-16-44"></a><span class="w">        </span><span class="c1">// we hand over to GET</span>
+<a id="__codelineno-16-44" name="__codelineno-16-44"></a><span class="w">         </span><span class="c1">// passa o controlo para o GET</span>
 <a id="__codelineno-16-45" name="__codelineno-16-45"></a><span class="w">        </span><span class="n">doGet</span><span class="p">(</span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">response</span><span class="p">);</span>
 <a id="__codelineno-16-46" name="__codelineno-16-46"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-16-47" name="__codelineno-16-47"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linhas 20–22: o método [init] executado quando o servlet é carregado pela primeira vez
+  <li>linhas 20-22: o método [init] executado no carregamento inicial do servlet
   </li>
-  <li>linhas 25-28: o método [doGet] chamado pelo servidor web quando é feita uma solicitação GET à aplicação
+  <li>linhas 25-28: o método [doGet] chamado pelo servidor web quando é feita uma solicitação do tipo GET à aplicação
   </li>
-  <li>linhas 42-46: o método [doPost] chamado pelo servidor web quando é feita uma solicitação POST à aplicação. Conforme mostrado, isto também será tratado pelo método [doGet] (linha 45).
+  <li>linhas 42-46: o método [doPost] chamado pelo servidor web quando é feita uma solicitação do tipo POST à aplicação. Como se pode ver, esta será também processada pelo método [doGet] (linha 45).
   </li>
-  <li>linhas 31-33: o método [doInit] trata da ação n.º 1 [GET /person1/main]
+  <li>linhas 31-33: o método [doInit] processa a ação n.º 1 [GET /personne1/main]
   </li>
-  <li>Linhas 36–39: o método [doValidationFormulaire] trata da ação n.º 2 [POST /person1/main] com os parâmetros enviados [txtName, txtAge, action].
+  <li>linhas 36-39: o método [doValidationFormulaire] processa a ação n.º 2 [POST /personne1/main] com os parâmetros enviados [txtNom, txtAge, action].
   </li>
 </ul>
 
-<p>Vamos agora descrever os vários métodos do controlador</p>
+<p>Passamos agora a descrever os diferentes métodos do controlador</p>
 <h3 id="572-inicializacao-do-controlador">5.7.2. <span style="color: #4f81bd">Inicialização do controlador</span></h3>
-<p>Quando a classe do controlador é carregada pelo contentor de servlets, o seu método [init] é executado. Isto acontece apenas uma vez. Uma vez carregado na memória, o controlador permanece lá e processa pedidos de diferentes clientes. Cada cliente é tratado por um segmento de execução separado, pelo que os métodos do controlador são executados simultaneamente por diferentes segmentos. Note-se que, por esta razão, o controlador não deve ter quaisquer campos que os seus métodos possam modificar. Os seus campos devem ser de leitura apenas. São inicializados pelo método [init], que é a sua função principal. Este método tem a característica única de ser executado apenas uma vez por uma única thread. Portanto, não há problemas com o acesso simultâneo aos campos do controlador dentro deste método. O objetivo do método [init] é inicializar os objetos necessários à aplicação web, que serão partilhados em modo de leitura apenas por todas as threads do cliente. Estes objetos partilhados podem ser colocados em dois locais:</p>
+<p>Quando a classe do controlador é carregada pelo contentor de servlets, o seu método [init] é executado. Esta será a única vez. Uma vez carregado na memória, o controlador permanecerá lá e processará os pedidos dos diferentes clientes. Cada cliente é alvo de um thread de execução e, assim, os métodos do controlador são executados simultaneamente por diferentes threads. Recorde-se que, por esta razão, o controlador não deve ter campos que os seus métodos possam alterar. Os seus campos devem ser de leitura única. São inicializados pelo método [init], cuja função principal é precisamente essa. Este método tem, de facto, a particularidade de ser executado uma única vez por um único thread. Não há, portanto, problemas de acesso concorrente aos campos do controlador neste método. O método [init] tem como objetivo inicializar os objetos necessários à aplicação web e que serão partilhados em modo de leitura apenas por todas as threads de cliente. Estes objetos partilhados podem ser colocados em dois locais:</p>
 <ul>
-  <li>os campos privados do controlador
+  <li>nos campos privados do controlador
   </li>
   <li>o contexto de execução da aplicação (ServletContext)
   </li>
 </ul>
 
-<p>O código para o método [init] do controlador [ServletPersonne] é o seguinte:</p>
+<p>O código do método [init] do controlador [ServletPersonne] é o seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-17-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-17-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-17-3"> 3</a></span>
@@ -1848,31 +1850,31 @@
 <a id="__codelineno-17-3" name="__codelineno-17-3"></a><span class="p">...</span>
 <a id="__codelineno-17-4" name="__codelineno-17-4"></a><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;serial&quot;</span><span class="p">)</span>
 <a id="__codelineno-17-5" name="__codelineno-17-5"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ServletPersonne</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HttpServlet</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-17-6" name="__codelineno-17-6"></a><span class="w">    </span><span class="c1">// instance parameters</span>
+<a id="__codelineno-17-6" name="__codelineno-17-6"></a><span class="w">     </span><span class="c1">// parâmetros de instância</span>
 <a id="__codelineno-17-7" name="__codelineno-17-7"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">urlErreurs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
 <a id="__codelineno-17-8" name="__codelineno-17-8"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">ArrayList</span><span class="w"> </span><span class="n">erreursInitialisation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="p">();</span>
 <a id="__codelineno-17-9" name="__codelineno-17-9"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">paramètres</span><span class="o">=</span><span class="p">{</span><span class="s">&quot;urlFormulaire&quot;</span><span class="p">,</span><span class="s">&quot;urlReponse&quot;</span><span class="p">};</span>
 <a id="__codelineno-17-10" name="__codelineno-17-10"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">Map</span><span class="w"> </span><span class="n">params</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">HashMap</span><span class="o">&lt;</span><span class="n">String</span><span class="p">,</span><span class="n">String</span><span class="o">&gt;</span><span class="p">();</span>
 <a id="__codelineno-17-11" name="__codelineno-17-11"></a>
-<a id="__codelineno-17-12" name="__codelineno-17-12"></a><span class="w">    </span><span class="c1">// init</span>
+<a id="__codelineno-17-12" name="__codelineno-17-12"></a><span class="w">     </span><span class="c1">// inicialização</span>
 <a id="__codelineno-17-13" name="__codelineno-17-13"></a><span class="w">    </span><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;unchecked&quot;</span><span class="p">)</span>
 <a id="__codelineno-17-14" name="__codelineno-17-14"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">init</span><span class="p">()</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-17-15" name="__codelineno-17-15"></a><span class="w">        </span><span class="c1">// retrieve servlet initialization parameters</span>
+<a id="__codelineno-17-15" name="__codelineno-17-15"></a><span class="w">         </span><span class="c1">// recuperam-se os parâmetros de inicialização do servlet</span>
 <a id="__codelineno-17-16" name="__codelineno-17-16"></a><span class="w">        </span><span class="n">ServletConfig</span><span class="w"> </span><span class="n">config</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">getServletConfig</span><span class="p">();</span>
-<a id="__codelineno-17-17" name="__codelineno-17-17"></a><span class="w">        </span><span class="c1">// other initialization parameters are processed</span>
+<a id="__codelineno-17-17" name="__codelineno-17-17"></a><span class="w">         </span><span class="c1">// processamos os restantes parâmetros de inicialização</span>
 <a id="__codelineno-17-18" name="__codelineno-17-18"></a><span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">valeur</span><span class="o">=</span><span class="kc">null</span><span class="p">;</span>
 <a id="__codelineno-17-19" name="__codelineno-17-19"></a><span class="w">        </span><span class="k">for</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="o">=</span><span class="mi">0</span><span class="p">;</span><span class="n">i</span><span class="o">&lt;</span><span class="n">paramètres</span><span class="p">.</span><span class="na">length</span><span class="p">;</span><span class="n">i</span><span class="o">++</span><span class="p">){</span>
-<a id="__codelineno-17-20" name="__codelineno-17-20"></a><span class="w">            </span><span class="c1">// parameter value</span>
+<a id="__codelineno-17-20" name="__codelineno-17-20"></a><span class="w">             </span><span class="c1">// valor do parâmetro</span>
 <a id="__codelineno-17-21" name="__codelineno-17-21"></a><span class="w">            </span><span class="n">valeur</span><span class="o">=</span><span class="n">config</span><span class="p">.</span><span class="na">getInitParameter</span><span class="p">(</span><span class="n">paramètres</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="p">);</span>
-<a id="__codelineno-17-22" name="__codelineno-17-22"></a><span class="w">            </span><span class="c1">// present parameter?</span>
+<a id="__codelineno-17-22" name="__codelineno-17-22"></a><span class="w">             </span><span class="c1">// o parâmetro existe?</span>
 <a id="__codelineno-17-23" name="__codelineno-17-23"></a><span class="w">            </span><span class="k">if</span><span class="p">(</span><span class="n">valeur</span><span class="o">==</span><span class="kc">null</span><span class="p">){</span>
-<a id="__codelineno-17-24" name="__codelineno-17-24"></a><span class="w">                </span><span class="c1">// we note the error</span>
+<a id="__codelineno-17-24" name="__codelineno-17-24"></a><span class="w">                 </span><span class="c1">// regista-se o erro</span>
 <a id="__codelineno-17-25" name="__codelineno-17-25"></a><span class="w">                </span><span class="n">erreursInitialisation</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="s">&quot;Le paramètre [&quot;</span><span class="o">+</span><span class="n">paramètres</span><span class="o">[</span><span class="n">i</span><span class="o">]+</span><span class="s">&quot;] n&#39;a pas été initialisé&quot;</span><span class="p">);</span>
 <a id="__codelineno-17-26" name="__codelineno-17-26"></a><span class="w">            </span><span class="p">}</span><span class="k">else</span><span class="p">{</span>
-<a id="__codelineno-17-27" name="__codelineno-17-27"></a><span class="w">                </span><span class="c1">// parameter value is stored</span>
+<a id="__codelineno-17-27" name="__codelineno-17-27"></a><span class="w">                 </span><span class="c1">// armazena-se o valor do parâmetro</span>
 <a id="__codelineno-17-28" name="__codelineno-17-28"></a><span class="w">                </span><span class="n">params</span><span class="p">.</span><span class="na">put</span><span class="p">(</span><span class="n">paramètres</span><span class="o">[</span><span class="n">i</span><span class="o">]</span><span class="p">,</span><span class="n">valeur</span><span class="p">);</span>
 <a id="__codelineno-17-29" name="__codelineno-17-29"></a><span class="w">            </span><span class="p">}</span>
-<a id="__codelineno-17-30" name="__codelineno-17-30"></a><span class="w">            </span><span class="c1">// the [errors] view url has a special treatment</span>
+<a id="__codelineno-17-30" name="__codelineno-17-30"></a><span class="w">             </span><span class="c1">// a URL da vista [erreurs] tem um tratamento específico</span>
 <a id="__codelineno-17-31" name="__codelineno-17-31"></a><span class="w">            </span><span class="n">urlErreurs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">config</span><span class="p">.</span><span class="na">getInitParameter</span><span class="p">(</span><span class="s">&quot;urlErreurs&quot;</span><span class="p">);</span>
 <a id="__codelineno-17-32" name="__codelineno-17-32"></a><span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">urlErreurs</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="kc">null</span><span class="p">)</span>
 <a id="__codelineno-17-33" name="__codelineno-17-33"></a><span class="w">                </span><span class="k">throw</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ServletException</span><span class="p">(</span>
@@ -1883,22 +1885,22 @@
 <a id="__codelineno-17-38" name="__codelineno-17-38"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linha 16: a configuração da aplicação web é recuperada, ou seja, o conteúdo do ficheiro [web.xml]
+  <li>linha 16: recupera-se a configuração da aplicação web, c.a.d. O conteúdo do ficheiro [web.xml]
   </li>
-  <li>linhas 19–29: recuperam os parâmetros de inicialização do servlet, cujos nomes estão definidos na matriz [parameters] na linha 9
+  <li>linhas 19-29: recuperam-se os parâmetros de inicialização do servlet, cujos nomes estão definidos na tabela [paramètres] da linha 9
   </li>
   <li>linha 21: o valor do parâmetro é recuperado
   </li>
-  <li>linha 25: se o parâmetro estiver em falta, o erro é adicionado à lista de erros [initializationErrors], inicialmente vazia (linha 8).
+  <li>linha 25: se o parâmetro estiver ausente, o erro é adicionado à lista de erros [erreursInitialisation], inicialmente vazia (linha 8).
   </li>
-  <li>Linha 28: Se o parâmetro estiver presente, é armazenado juntamente com o seu valor no dicionário [params], inicialmente vazio (linha 10).
+  <li>linha 28: se o parâmetro estiver presente, é armazenado com o seu valor no dicionário [params], inicialmente vazio (linha 10).
   </li>
-  <li>linhas 31–35: o parâmetro [urlErrors] deve estar presente, pois especifica a URL da vista [errors] capaz de exibir quaisquer erros de inicialização. Se não existir, a aplicação é encerrada através do lançamento de uma [ServletException] (linha 33).
+  <li>linhas 31-35: o parâmetro [urlErreurs] deve estar obrigatoriamente presente, pois indica o URL da vista [erreurs] capaz de apresentar eventuais erros de inicialização. Se não existir, a aplicação é interrompida através do lançamento de um [ServletException] (linha 33).
   </li>
 </ul>
 
 <h3 id="573-o-metodo-doget">5.7.3. <span style="color: #4f81bd">O método [doGet]</span></h3>
-<p>O método [doGet] trata tanto de pedidos GET como POST para o servlet, uma vez que o método [doPost] redireciona para o método [doGet]. O seu código é o seguinte:</p>
+<p>O método [doGet] processa tanto os pedidos GET como os POST no servlet, uma vez que o método [doPost] remete para o método [doGet]. O seu código é o seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-18-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-18-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-18-3"> 3</a></span>
@@ -1959,7 +1961,7 @@
 <a id="__codelineno-18-3" name="__codelineno-18-3"></a><span class="p">...</span>
 <a id="__codelineno-18-4" name="__codelineno-18-4"></a><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;serial&quot;</span><span class="p">)</span>
 <a id="__codelineno-18-5" name="__codelineno-18-5"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ServletPersonne</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HttpServlet</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-18-6" name="__codelineno-18-6"></a><span class="w">    </span><span class="c1">// instance parameters</span>
+<a id="__codelineno-18-6" name="__codelineno-18-6"></a><span class="w">     </span><span class="c1">// parâmetros de instância</span>
 <a id="__codelineno-18-7" name="__codelineno-18-7"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">urlErreurs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
 <a id="__codelineno-18-8" name="__codelineno-18-8"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">ArrayList</span><span class="w"> </span><span class="n">erreursInitialisation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="p">();</span>
 <a id="__codelineno-18-9" name="__codelineno-18-9"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">paramètres</span><span class="o">=</span><span class="p">{</span><span class="s">&quot;urlFormulaire&quot;</span><span class="p">,</span><span class="s">&quot;urlReponse&quot;</span><span class="p">};</span>
@@ -1970,76 +1972,76 @@
 <a id="__codelineno-18-14" name="__codelineno-18-14"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">doGet</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span>
 <a id="__codelineno-18-15" name="__codelineno-18-15"></a><span class="w">            </span><span class="kd">throws</span><span class="w"> </span><span class="n">IOException</span><span class="p">,</span><span class="w"> </span><span class="n">ServletException</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-18-16" name="__codelineno-18-16"></a>
-<a id="__codelineno-18-17" name="__codelineno-18-17"></a><span class="w">        </span><span class="c1">// check how the servlet was initialized</span>
+<a id="__codelineno-18-17" name="__codelineno-18-17"></a><span class="w">         </span><span class="c1">// verifica-se como decorreu a inicialização do servlet</span>
 <a id="__codelineno-18-18" name="__codelineno-18-18"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">erreursInitialisation</span><span class="p">.</span><span class="na">size</span><span class="p">()</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-18-19" name="__codelineno-18-19"></a><span class="w">            </span><span class="c1">// we hand over to the error page</span>
+<a id="__codelineno-18-19" name="__codelineno-18-19"></a><span class="w">             </span><span class="c1">// passa-se o controlo para a página de erros</span>
 <a id="__codelineno-18-20" name="__codelineno-18-20"></a><span class="w">            </span><span class="n">request</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;erreurs&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">erreursInitialisation</span><span class="p">);</span>
 <a id="__codelineno-18-21" name="__codelineno-18-21"></a><span class="w">            </span><span class="n">getServletContext</span><span class="p">().</span><span class="na">getRequestDispatcher</span><span class="p">(</span><span class="n">urlErreurs</span><span class="p">).</span><span class="na">forward</span><span class="p">(</span>
 <a id="__codelineno-18-22" name="__codelineno-18-22"></a><span class="w">                    </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">response</span><span class="p">);</span>
-<a id="__codelineno-18-23" name="__codelineno-18-23"></a><span class="w">            </span><span class="c1">// end</span>
+<a id="__codelineno-18-23" name="__codelineno-18-23"></a><span class="w">             </span><span class="c1">// fim</span>
 <a id="__codelineno-18-24" name="__codelineno-18-24"></a><span class="w">            </span><span class="k">return</span><span class="p">;</span>
 <a id="__codelineno-18-25" name="__codelineno-18-25"></a><span class="w">        </span><span class="p">}</span>
 <a id="__codelineno-18-26" name="__codelineno-18-26"></a>
-<a id="__codelineno-18-27" name="__codelineno-18-27"></a><span class="w">        </span><span class="c1">// retrieve the request sending method</span>
+<a id="__codelineno-18-27" name="__codelineno-18-27"></a><span class="w">         </span><span class="c1">// recuperamos o método de envio da solicitação</span>
 <a id="__codelineno-18-28" name="__codelineno-18-28"></a><span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">méthode</span><span class="o">=</span><span class="n">request</span><span class="p">.</span><span class="na">getMethod</span><span class="p">().</span><span class="na">toLowerCase</span><span class="p">();</span>
-<a id="__codelineno-18-29" name="__codelineno-18-29"></a><span class="w">        </span><span class="c1">// retrieve the action to be executed</span>
+<a id="__codelineno-18-29" name="__codelineno-18-29"></a><span class="w">         </span><span class="c1">// recupera-se a ação a executar</span>
 <a id="__codelineno-18-30" name="__codelineno-18-30"></a><span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">action</span><span class="o">=</span><span class="n">request</span><span class="p">.</span><span class="na">getParameter</span><span class="p">(</span><span class="s">&quot;action&quot;</span><span class="p">);</span>
-<a id="__codelineno-18-31" name="__codelineno-18-31"></a><span class="w">        </span><span class="c1">// action?</span>
+<a id="__codelineno-18-31" name="__codelineno-18-31"></a><span class="w">         </span><span class="c1">// ação?</span>
 <a id="__codelineno-18-32" name="__codelineno-18-32"></a><span class="w">        </span><span class="k">if</span><span class="p">(</span><span class="n">action</span><span class="o">==</span><span class="kc">null</span><span class="p">){</span>
 <a id="__codelineno-18-33" name="__codelineno-18-33"></a><span class="w">            </span><span class="n">action</span><span class="o">=</span><span class="s">&quot;init&quot;</span><span class="p">;</span>
 <a id="__codelineno-18-34" name="__codelineno-18-34"></a><span class="w">        </span><span class="p">}</span>
-<a id="__codelineno-18-35" name="__codelineno-18-35"></a><span class="w">        </span><span class="c1">// execution action</span>
+<a id="__codelineno-18-35" name="__codelineno-18-35"></a><span class="w">         </span><span class="c1">// execução da ação</span>
 <a id="__codelineno-18-36" name="__codelineno-18-36"></a><span class="w">        </span><span class="k">if</span><span class="p">(</span><span class="n">méthode</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="s">&quot;get&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">action</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="s">&quot;init&quot;</span><span class="p">)){</span>
-<a id="__codelineno-18-37" name="__codelineno-18-37"></a><span class="w">            </span><span class="c1">// start application</span>
+<a id="__codelineno-18-37" name="__codelineno-18-37"></a><span class="w">             </span><span class="c1">// início da aplicação</span>
 <a id="__codelineno-18-38" name="__codelineno-18-38"></a><span class="w">            </span><span class="n">doInit</span><span class="p">(</span><span class="n">request</span><span class="p">,</span><span class="n">response</span><span class="p">);</span>
 <a id="__codelineno-18-39" name="__codelineno-18-39"></a><span class="w">            </span><span class="k">return</span><span class="p">;</span>
 <a id="__codelineno-18-40" name="__codelineno-18-40"></a><span class="w">        </span><span class="p">}</span>
 <a id="__codelineno-18-41" name="__codelineno-18-41"></a><span class="w">        </span><span class="k">if</span><span class="p">(</span><span class="n">méthode</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="s">&quot;post&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">action</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="s">&quot;validationFormulaire&quot;</span><span class="p">)){</span>
-<a id="__codelineno-18-42" name="__codelineno-18-42"></a><span class="w">            </span><span class="c1">// validation of input form</span>
+<a id="__codelineno-18-42" name="__codelineno-18-42"></a><span class="w">             </span><span class="c1">// validação do formulário de introdução de dados</span>
 <a id="__codelineno-18-43" name="__codelineno-18-43"></a><span class="w">            </span><span class="n">doValidationFormulaire</span><span class="p">(</span><span class="n">request</span><span class="p">,</span><span class="n">response</span><span class="p">);</span>
 <a id="__codelineno-18-44" name="__codelineno-18-44"></a><span class="w">            </span><span class="k">return</span><span class="p">;</span>
 <a id="__codelineno-18-45" name="__codelineno-18-45"></a><span class="w">        </span><span class="p">}</span>
-<a id="__codelineno-18-46" name="__codelineno-18-46"></a><span class="w">        </span><span class="c1">// other cases</span>
+<a id="__codelineno-18-46" name="__codelineno-18-46"></a><span class="w">         </span><span class="c1">// outros casos</span>
 <a id="__codelineno-18-47" name="__codelineno-18-47"></a><span class="w">        </span><span class="n">doInit</span><span class="p">(</span><span class="n">request</span><span class="p">,</span><span class="n">response</span><span class="p">);</span>
 <a id="__codelineno-18-48" name="__codelineno-18-48"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-18-49" name="__codelineno-18-49"></a>
-<a id="__codelineno-18-50" name="__codelineno-18-50"></a><span class="w">    </span><span class="c1">// post</span>
+<a id="__codelineno-18-50" name="__codelineno-18-50"></a><span class="w">     </span><span class="c1">// envio</span>
 <a id="__codelineno-18-51" name="__codelineno-18-51"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">doPost</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span>
 <a id="__codelineno-18-52" name="__codelineno-18-52"></a><span class="w">            </span><span class="kd">throws</span><span class="w"> </span><span class="n">IOException</span><span class="p">,</span><span class="w"> </span><span class="n">ServletException</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-18-53" name="__codelineno-18-53"></a><span class="w">        </span><span class="c1">// we hand over to GET</span>
+<a id="__codelineno-18-53" name="__codelineno-18-53"></a><span class="w">         </span><span class="c1">// passa o controlo para o GET</span>
 <a id="__codelineno-18-54" name="__codelineno-18-54"></a><span class="w">        </span><span class="n">doGet</span><span class="p">(</span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">response</span><span class="p">);</span>
 <a id="__codelineno-18-55" name="__codelineno-18-55"></a><span class="w">    </span><span class="p">}</span>
 <a id="__codelineno-18-56" name="__codelineno-18-56"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>Linhas 18–25: Verificamos se a lista de erros de inicialização está vazia. Se não estiver, exibimos a vista [errors(initializationErrors)], que irá relatar o(s) erro(s).
+  <li>linhas 18-25: verifica-se se a lista de erros de inicialização está vazia. Se não for esse o caso, é apresentada a vista [erreurs(erreursInitialisation)], que irá sinalizar o(s) erro(s).
   </li>
 </ul>
 
-<p>Para compreender este código, é necessário recordar o modelo de visualização [errors]:</p>
+<p>Para compreender este código, é necessário recordar o modelo da vista [erreurs]:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>&lt;%
-<a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>// on récupère les données du modèle
+<a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a>// recuperação dos dados do modelo
 <a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>  ArrayList erreurs=(ArrayList)request.getAttribute(&quot;erreurs&quot;);  
 <a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>%&gt;
 </code></pre></div>
-<p>A vista [erros] espera uma chave chamada &quot;erros&quot; na solicitação. O controlador cria essa chave na linha 20.</p>
+<p>A vista [erreurs] espera um elemento-chave «erros» na consulta. O controlador cria esse elemento na linha 20.</p>
 <ul>
-  <li>Linha 28: Recuperamos o método [get] ou [post] que o cliente utilizou para efetuar a solicitação
+  <li>linha 28: recupera-se o método [get] ou [post] que o cliente utilizou para efetuar a sua consulta
   </li>
-  <li>linha 30: recuperamos o valor do parâmetro [action] da solicitação. Lembre-se de que, na nossa aplicação, apenas a solicitação n.º 2 [POST /person1/main] possui o parâmetro [action]. Nesta solicitação, ele tem o valor [validationFormulaire].
+  <li>linha 30: recupera-se o valor do parâmetro [action] da consulta. Recorde-se que, na nossa aplicação, apenas a consulta n.º 2, [POST /personne1/main], possui o parâmetro [action]. Nesta consulta, este tem o valor [validationFormulaire].
   </li>
-  <li>Linhas 31–34: Se o parâmetro [action] não estiver presente, atribuímos-lhe o valor &quot;init&quot;. Este será o caso da solicitação inicial n.º 1 [GET /person1/main].
+  <li>linhas 31-34: se o parâmetro [action] não estiver presente, atribui-se-lhe o valor «init». Será este o caso na consulta inicial n.º 1, [GET /personne1/main].
   </li>
-  <li>Linhas 36–40: Processamento da solicitação n.º 1 [GET /person1/main].
+  <li>linhas 36-40: processamento da solicitação n.º 1 [GET /personne1/main].
   </li>
-  <li>Linhas 41–45: Processamento da solicitação #2 [POST /person1/main].
+  <li>linhas 41-45: processamento da solicitação n.º 2 [POST /personne1/main].
   </li>
-  <li>Linha 47: Se nenhum dos dois casos anteriores se aplicar, procedemos como se estivéssemos no caso n.º 1
+  <li>linha 47: se não estivermos num dos dois casos anteriores, procedemos como se estivéssemos no caso n.º 1
   </li>
 </ul>
 
 <h3 id="574-o-metodo-doinit">5.7.4. <span style="color: #4f81bd">O método [doInit]</span></h3>
-<p>Este método trata da solicitação n.º 1 [GET /person1/main]. Para esta solicitação, deve retornar a vista vazia [form(name, age)]. O seu código é o seguinte:</p>
+<p>Este método processa a consulta n.º 1 [GET /personne1/main]. Nesta consulta, deve enviar a vista [formulaire(nom,age)] vazia. O seu código é o seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-20-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-20-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-20-3"> 3</a></span>
@@ -2067,16 +2069,16 @@
 <a id="__codelineno-20-3" name="__codelineno-20-3"></a>
 <a id="__codelineno-20-4" name="__codelineno-20-4"></a><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;serial&quot;</span><span class="p">)</span>
 <a id="__codelineno-20-5" name="__codelineno-20-5"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ServletPersonne</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HttpServlet</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-20-6" name="__codelineno-20-6"></a><span class="w">    </span><span class="c1">// instance parameters</span>
+<a id="__codelineno-20-6" name="__codelineno-20-6"></a><span class="w">     </span><span class="c1">// parâmetros de instância</span>
 <a id="__codelineno-20-7" name="__codelineno-20-7"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">urlErreurs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
 <a id="__codelineno-20-8" name="__codelineno-20-8"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">ArrayList</span><span class="w"> </span><span class="n">erreursInitialisation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="p">();</span>
 <a id="__codelineno-20-9" name="__codelineno-20-9"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">paramètres</span><span class="o">=</span><span class="p">{</span><span class="s">&quot;urlFormulaire&quot;</span><span class="p">,</span><span class="s">&quot;urlReponse&quot;</span><span class="p">};</span>
 <a id="__codelineno-20-10" name="__codelineno-20-10"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">Map</span><span class="w"> </span><span class="n">params</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">HashMap</span><span class="o">&lt;</span><span class="n">String</span><span class="p">,</span><span class="n">String</span><span class="o">&gt;</span><span class="p">();</span>
 <a id="__codelineno-20-11" name="__codelineno-20-11"></a>
 <a id="__codelineno-20-12" name="__codelineno-20-12"></a><span class="p">...</span><span class="w">    </span>
-<a id="__codelineno-20-13" name="__codelineno-20-13"></a><span class="w">    </span><span class="c1">// initial view display</span>
+<a id="__codelineno-20-13" name="__codelineno-20-13"></a><span class="w">     </span><span class="c1">// exibição da vista inicial</span>
 <a id="__codelineno-20-14" name="__codelineno-20-14"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">doInit</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="p">,</span><span class="w"> </span><span class="n">IOException</span><span class="p">{</span>
-<a id="__codelineno-20-15" name="__codelineno-20-15"></a><span class="w">        </span><span class="c1">// send the empty form</span>
+<a id="__codelineno-20-15" name="__codelineno-20-15"></a><span class="w">         </span><span class="c1">// envia-se o formulário em branco</span>
 <a id="__codelineno-20-16" name="__codelineno-20-16"></a><span class="w">        </span><span class="n">request</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;nom&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">);</span>
 <a id="__codelineno-20-17" name="__codelineno-20-17"></a><span class="w">        </span><span class="n">request</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;age&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">);</span>
 <a id="__codelineno-20-18" name="__codelineno-20-18"></a><span class="w">        </span><span class="n">getServletContext</span><span class="p">().</span><span class="na">getRequestDispatcher</span><span class="p">((</span><span class="n">String</span><span class="p">)</span><span class="n">params</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">&quot;urlFormulaire&quot;</span><span class="p">)).</span><span class="na">forward</span><span class="p">(</span>
@@ -2087,25 +2089,25 @@
 <a id="__codelineno-20-23" name="__codelineno-20-23"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linhas 18-19: a vista [form] é apresentada. Recorde o modelo esperado por esta vista:
+  <li>linhas 18-19: a vista [formulaire] é apresentada. Recorde-se o modelo esperado por esta vista:
   </li>
 </ul>
 
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on récupère les données du modèle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// recuperam-se os dados do modelo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String nom=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String age=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
 </code></pre></div>
 
 <ul>
-  <li>Linhas 16-17: O modelo [name, age] da vista [form] é inicializado com cadeias de caracteres vazias.
+  <li>linhas 16-17: o modelo [nom,age] da vista [formulaire] é inicializado com cadeias de caracteres vazias.
   </li>
 </ul>
 
-<h3 id="575-o-metodo-dovalidationform">5.7.5. <span style="color: #4f81bd">O método [doValidationForm]</span></h3>
-<p>Este método processa a solicitação n.º 2 [POST /person1/main], na qual os parâmetros enviados são [action, txtName, txtAge]. O seu código é o seguinte:</p>
+<h3 id="575-o-metodo-dovalidationformulaire">5.7.5. <span style="color: #4f81bd">O método [doValidationFormulaire]</span></h3>
+<p>Este método processa a solicitação n.º 2 [POST /personne1/main], na qual os parâmetros enviados são [action, txtNom, txtAge]. O seu código é o seguinte:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-21-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-21-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-21-3"> 3</a></span>
@@ -2152,35 +2154,35 @@
 <a id="__codelineno-21-3" name="__codelineno-21-3"></a><span class="p">...</span>
 <a id="__codelineno-21-4" name="__codelineno-21-4"></a><span class="nd">@SuppressWarnings</span><span class="p">(</span><span class="s">&quot;serial&quot;</span><span class="p">)</span>
 <a id="__codelineno-21-5" name="__codelineno-21-5"></a><span class="kd">public</span><span class="w"> </span><span class="kd">class</span> <span class="nc">ServletPersonne</span><span class="w"> </span><span class="kd">extends</span><span class="w"> </span><span class="n">HttpServlet</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-21-6" name="__codelineno-21-6"></a><span class="w">    </span><span class="c1">// instance parameters</span>
+<a id="__codelineno-21-6" name="__codelineno-21-6"></a><span class="w">     </span><span class="c1">// parâmetros de instância</span>
 <a id="__codelineno-21-7" name="__codelineno-21-7"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="n">urlErreurs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span>
 <a id="__codelineno-21-8" name="__codelineno-21-8"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">ArrayList</span><span class="w"> </span><span class="n">erreursInitialisation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="p">();</span>
 <a id="__codelineno-21-9" name="__codelineno-21-9"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">paramètres</span><span class="o">=</span><span class="p">{</span><span class="s">&quot;urlFormulaire&quot;</span><span class="p">,</span><span class="s">&quot;urlReponse&quot;</span><span class="p">};</span>
 <a id="__codelineno-21-10" name="__codelineno-21-10"></a><span class="w">    </span><span class="kd">private</span><span class="w"> </span><span class="n">Map</span><span class="w"> </span><span class="n">params</span><span class="o">=</span><span class="k">new</span><span class="w"> </span><span class="n">HashMap</span><span class="o">&lt;</span><span class="n">String</span><span class="p">,</span><span class="n">String</span><span class="o">&gt;</span><span class="p">();</span>
 <a id="__codelineno-21-11" name="__codelineno-21-11"></a><span class="p">...</span>
-<a id="__codelineno-21-12" name="__codelineno-21-12"></a><span class="w">    </span><span class="c1">// form validation</span>
+<a id="__codelineno-21-12" name="__codelineno-21-12"></a><span class="w">     </span><span class="c1">// validação do formulário</span>
 <a id="__codelineno-21-13" name="__codelineno-21-13"></a><span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="nf">doValidationFormulaire</span><span class="p">(</span><span class="n">HttpServletRequest</span><span class="w"> </span><span class="n">request</span><span class="p">,</span>
 <a id="__codelineno-21-14" name="__codelineno-21-14"></a><span class="w">            </span><span class="n">HttpServletResponse</span><span class="w"> </span><span class="n">response</span><span class="p">)</span><span class="w"> </span><span class="kd">throws</span><span class="w"> </span><span class="n">ServletException</span><span class="p">,</span><span class="w"> </span><span class="n">IOException</span><span class="p">{</span>
-<a id="__codelineno-21-15" name="__codelineno-21-15"></a><span class="w">        </span><span class="c1">// parameters are retrieved</span>
+<a id="__codelineno-21-15" name="__codelineno-21-15"></a><span class="w">         </span><span class="c1">// recuperam-se os parâmetros</span>
 <a id="__codelineno-21-16" name="__codelineno-21-16"></a><span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">nom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">request</span><span class="p">.</span><span class="na">getParameter</span><span class="p">(</span><span class="s">&quot;txtNom&quot;</span><span class="p">);</span>
 <a id="__codelineno-21-17" name="__codelineno-21-17"></a><span class="w">        </span><span class="n">String</span><span class="w"> </span><span class="n">age</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">request</span><span class="p">.</span><span class="na">getParameter</span><span class="p">(</span><span class="s">&quot;txtAge&quot;</span><span class="p">);</span>
-<a id="__codelineno-21-18" name="__codelineno-21-18"></a><span class="w">        </span><span class="c1">// parameter verification</span>
+<a id="__codelineno-21-18" name="__codelineno-21-18"></a><span class="w">         </span><span class="c1">// verificação dos parâmetros</span>
 <a id="__codelineno-21-19" name="__codelineno-21-19"></a><span class="w">        </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="w"> </span><span class="n">erreursAppel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ArrayList</span><span class="o">&lt;</span><span class="n">String</span><span class="o">&gt;</span><span class="p">();</span>
-<a id="__codelineno-21-20" name="__codelineno-21-20"></a><span class="w">        </span><span class="c1">// name must be non-empty</span>
+<a id="__codelineno-21-20" name="__codelineno-21-20"></a><span class="w">         </span><span class="c1">// o nome não pode estar vazio</span>
 <a id="__codelineno-21-21" name="__codelineno-21-21"></a><span class="w">        </span><span class="n">nom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">nom</span><span class="p">.</span><span class="na">trim</span><span class="p">();</span>
 <a id="__codelineno-21-22" name="__codelineno-21-22"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">nom</span><span class="p">.</span><span class="na">equals</span><span class="p">(</span><span class="s">&quot;&quot;</span><span class="p">))</span>
 <a id="__codelineno-21-23" name="__codelineno-21-23"></a><span class="w">            </span><span class="n">erreursAppel</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="s">&quot;Le champ [nom] n&#39;a pas été rempli&quot;</span><span class="p">);</span>
-<a id="__codelineno-21-24" name="__codelineno-21-24"></a><span class="w">        </span><span class="c1">// age must be an integer &gt;=0</span>
+<a id="__codelineno-21-24" name="__codelineno-21-24"></a><span class="w">         </span><span class="c1">// a idade deve ser um número inteiro &gt;=0</span>
 <a id="__codelineno-21-25" name="__codelineno-21-25"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">age</span><span class="p">.</span><span class="na">matches</span><span class="p">(</span><span class="s">&quot;^\\s*\\d+\\s*$&quot;</span><span class="p">))</span>
 <a id="__codelineno-21-26" name="__codelineno-21-26"></a><span class="w">            </span><span class="n">erreursAppel</span><span class="p">.</span><span class="na">add</span><span class="p">(</span><span class="s">&quot;Le champ [age] est erroné&quot;</span><span class="p">);</span>
-<a id="__codelineno-21-27" name="__codelineno-21-27"></a><span class="w">        </span><span class="c1">// errors in the parameters?</span>
+<a id="__codelineno-21-27" name="__codelineno-21-27"></a><span class="w">         </span><span class="c1">// Existem erros nos parâmetros?</span>
 <a id="__codelineno-21-28" name="__codelineno-21-28"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">erreursAppel</span><span class="p">.</span><span class="na">size</span><span class="p">()</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-21-29" name="__codelineno-21-29"></a><span class="w">            </span><span class="c1">// send error page</span>
+<a id="__codelineno-21-29" name="__codelineno-21-29"></a><span class="w">             </span><span class="c1">// envia-se a página de erros</span>
 <a id="__codelineno-21-30" name="__codelineno-21-30"></a><span class="w">            </span><span class="n">request</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;erreurs&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">erreursAppel</span><span class="p">);</span>
 <a id="__codelineno-21-31" name="__codelineno-21-31"></a><span class="w">            </span><span class="n">getServletContext</span><span class="p">().</span><span class="na">getRequestDispatcher</span><span class="p">(</span><span class="n">urlErreurs</span><span class="p">).</span><span class="na">forward</span><span class="p">(</span><span class="n">request</span><span class="p">,</span><span class="w"> </span><span class="n">response</span><span class="p">);</span>
 <a id="__codelineno-21-32" name="__codelineno-21-32"></a><span class="w">            </span><span class="k">return</span><span class="p">;</span>
 <a id="__codelineno-21-33" name="__codelineno-21-33"></a><span class="w">        </span><span class="p">}</span>
-<a id="__codelineno-21-34" name="__codelineno-21-34"></a><span class="w">        </span><span class="c1">// parameters are correct - send response page</span>
+<a id="__codelineno-21-34" name="__codelineno-21-34"></a><span class="w">         </span><span class="c1">// os parâmetros estão corretos — enviamos a página de resposta</span>
 <a id="__codelineno-21-35" name="__codelineno-21-35"></a><span class="w">        </span><span class="n">request</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;nom&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">nom</span><span class="p">);</span>
 <a id="__codelineno-21-36" name="__codelineno-21-36"></a><span class="w">        </span><span class="n">request</span><span class="p">.</span><span class="na">setAttribute</span><span class="p">(</span><span class="s">&quot;age&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">age</span><span class="p">);</span>
 <a id="__codelineno-21-37" name="__codelineno-21-37"></a><span class="w">        </span><span class="n">getServletContext</span><span class="p">().</span><span class="na">getRequestDispatcher</span><span class="p">((</span><span class="n">String</span><span class="p">)</span><span class="n">params</span><span class="p">.</span><span class="na">get</span><span class="p">(</span><span class="s">&quot;urlReponse&quot;</span><span class="p">)).</span><span class="na">forward</span><span class="p">(</span><span class="n">request</span><span class="p">,</span>
@@ -2191,39 +2193,39 @@
 <a id="__codelineno-21-42" name="__codelineno-21-42"></a><span class="p">}</span>
 </code></pre></div></td></tr></table></div>
 <ul>
-  <li>linhas 16-17: os valores dos parâmetros «txtNom» e «txtAge» são recuperados do pedido do cliente.
+  <li>linhas 16-17: recuperam-se da solicitação do cliente os valores dos parâmetros «txtNom» e «txtAge».
   </li>
   <li>linhas 19-26: verifica-se a validade destes dois parâmetros
   </li>
-  <li>linhas 28-33: se algum dos parâmetros estiver incorreto, é apresentada a vista [errors(callErrors)]. Recorde o modelo para esta vista:
+  <li>linhas 28-33: se algum dos parâmetros estiver incorreto, é apresentada a vista [erreurs(erreursAppel)]. Recorde-se o modelo desta vista:
   </li>
 </ul>
 
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// on récupère les données du modèle</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// recuperam-se os dados do modelo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ArrayList erreurs=(ArrayList)request.getAttribute(</span><span style="color:#2a00ff">&quot;erreurs&quot;</span><span style="color:#000000">);  </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
 </code></pre></div>
 
 <ul>
-  <li>linhas 35-38: se os dois parâmetros recuperados &quot;txtNom&quot; e &quot;txtAge&quot; tiverem valores válidos, a vista [response(name, age)] é apresentada. Recorde o modelo para a vista [response]:
+  <li>linhas 35-38: se os dois parâmetros «txtNom» e «txtAge» recuperados tiverem valores válidos, é apresentada a vista [reponse(nom,age)]. É necessário recordar o modelo da vista [reponse]:
   </li>
 </ul>
 
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// on récupère les données du modèle</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">// recuperam-se os dados do modelo</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String nom=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;nom&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String age=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;age&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 </code></pre></div>
 
-<h2 id="58-testes">5.8. <span style="color: #4f81bd">Testes</span></h2>
-<p>Vamos incluir o projeto [mvc-personne-01] nas aplicações do Tomcat, seguindo o procedimento descrito na secção<a href="#personne-test-accueil"><u><span style="color: #0563c1"> 3.3</span></u></a>:</p>
-<p><img src="images/100000000000012E00000060510581BB.png" width="211" height="67" style="width:5.59cm;height:1.776cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012E00000060510581BB.png" /></p>
-<p>Inicie o Tomcat. Depois de o fazer, podemos retomar os testes apresentados como exemplos na Secção<a href="#personne1-fonctionnement"><u><span style="color: #0563c1"> 5.1</span></u></a>. Podemos adicionar mais testes. Por exemplo, podemos remover um dos parâmetros de configuração <strong>urlXXX</strong> do <strong>ficheiro web.xml</strong> e ver o resultado. Conforme mostrado abaixo, um dos parâmetros está comentado no ficheiro [web.xml]:</p>
+<h2 id="58-tests">5.8. <span style="color: #4f81bd">Tests</span></h2>
+<p>Vamos incluir o projeto [mvc-personne-01] nas aplicações do Tomcat, seguindo o procedimento descrito no parágrafo<a href="nocoes-basicas-de-desenvolvimento-web-em-java.html#personne-test-accueil"><u><span style="color: #0563c1"> 3.3</span></u></a>:</p>
+<p><img src="images/100000000000012E00000060510581BB.png" width="211" height="67" style="width:5.59cm;height:1.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012E00000060510581BB.png" /></p>
+<p>Inicie o Tomcat. Feito isto, poderemos retomar os testes apresentados como exemplo no parágrafo<a href="#personne1-fonctionnement"><u><span style="color: #0563c1"> 5.1</span></u></a>. Poderemos adicionar mais testes. Por exemplo, podemos eliminar um dos parâmetros de configuração <strong>urlXXX</strong> em <strong>web.xml</strong> e observar o resultado. Assim, como se pode ver abaixo, um dos parâmetros foi colocado entre comentários em [web.xml]:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            &lt;init-param&gt;</span></span>
@@ -2235,8 +2237,8 @@
 <span class="odt-code-line"><span class="odt-code-line-content">        --&gt;</span></span>
 </code></pre></div>
 
-<p>Iniciamos ou reiniciamos o Tomcat e acedemos à URL [http://localhost:8080/personne1/main]. Obtemos a seguinte resposta:</p>
-<p><img src="images/100000000000019F00000097DCFFDAC0.png" width="291" height="106" style="width:7.691cm;height:2.798cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019F00000097DCFFDAC0.png" /></p>
+<p>Iniciamos/reiniciamos o Tomcat e acedemos à URL [http://localhost:8080/personne1/main]. Obtemos a seguinte resposta:</p>
+<p><img src="images/100000000000019F00000097DCFFDAC0.png" width="291" height="105" style="width:7.691cm;height:2.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019F00000097DCFFDAC0.png" /></p>
 
 
 
